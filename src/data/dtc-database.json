@@ -1,0 +1,1482 @@
+[
+  {
+    "code": "P0524",
+    "category": "engine",
+    "technical": "Engine Oil Pressure Too Low",
+    "title": "Oil pressure is too low",
+    "plain": "Oil is not being pushed around the engine strongly enough. Without it, metal parts rub together and can be ruined within minutes.",
+    "severity": "CRITICAL",
+    "safeToDrive": false,
+    "urgency": "NOW",
+    "causes": [
+      "The oil level is low or there is a leak",
+      "The oil pump is worn",
+      "The oil is old or the wrong type"
+    ],
+    "action": "Pull over safely, switch off the engine and check the oil level. Do not restart until it has been topped up and checked.",
+    "costMin": 3000,
+    "costMax": 45000,
+    "part": "Oil pump or oil seal",
+    "mechanicNote": "P0524 stored with low live oil pressure. Please check oil level and grade, confirm pressure with a mechanical gauge at idle and 2,000 RPM, then inspect the pickup screen, pump and bearings."
+  },
+  {
+    "code": "P0520",
+    "category": "engine",
+    "technical": "Engine Oil Pressure Sensor/Switch Circuit",
+    "title": "The oil pressure sensor has a fault",
+    "plain": "The sensor that measures oil pressure, or its wiring, is not working properly. The oil itself may be fine, but the car can no longer warn you.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "The oil pressure sensor has failed",
+      "A wire or plug is damaged",
+      "Oil has leaked into the connector"
+    ],
+    "action": "Check the oil level today. If it is fine, drive gently to a mechanic this week.",
+    "costMin": 2000,
+    "costMax": 7000,
+    "part": "Oil pressure sensor",
+    "mechanicNote": "P0520 stored: Engine Oil Pressure Sensor/Switch Circuit. Please confirm the fault with a scan tool and check for: the oil pressure sensor has failed; a wire or plug is damaged; oil has leaked into the connector. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0521",
+    "category": "engine",
+    "technical": "Engine Oil Pressure Sensor/Switch Range/Performance",
+    "title": "Oil pressure readings look wrong",
+    "plain": "The oil pressure reading does not match what the engine should be producing.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "The sensor is giving false readings",
+      "The oil is old or too thin",
+      "The oil pump is weakening"
+    ],
+    "action": "Check the oil level before driving and book a check this week.",
+    "costMin": 2000,
+    "costMax": 15000,
+    "part": "Oil pressure sensor",
+    "mechanicNote": "P0521 stored: Engine Oil Pressure Sensor/Switch Range/Performance. Please confirm the fault with a scan tool and check for: the sensor is giving false readings; the oil is old or too thin; the oil pump is weakening. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0522",
+    "category": "engine",
+    "technical": "Engine Oil Pressure Sensor/Switch Low Voltage",
+    "title": "The oil pressure sensor signal is too weak",
+    "plain": "The signal from the oil pressure sensor is lower than it should be, usually because of wiring.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A damaged wire",
+      "A failed sensor",
+      "Low oil level"
+    ],
+    "action": "Check the oil level, then have the sensor wiring tested this week.",
+    "costMin": 2000,
+    "costMax": 7000,
+    "part": "Oil pressure sensor",
+    "mechanicNote": "P0522 stored: Engine Oil Pressure Sensor/Switch Low Voltage. Please confirm the fault with a scan tool and check for: a damaged wire; a failed sensor; low oil level. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0523",
+    "category": "engine",
+    "technical": "Engine Oil Pressure Sensor/Switch High Voltage",
+    "title": "The oil pressure sensor signal is too strong",
+    "plain": "The signal from the oil pressure sensor is higher than it should be, so the reading cannot be trusted.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A short in the wiring",
+      "A failed sensor",
+      "A blocked oil passage"
+    ],
+    "action": "Have the sensor and wiring tested this week.",
+    "costMin": 2000,
+    "costMax": 7000,
+    "part": "Oil pressure sensor",
+    "mechanicNote": "P0523 stored: Engine Oil Pressure Sensor/Switch High Voltage. Please confirm the fault with a scan tool and check for: a short in the wiring; a failed sensor; a blocked oil passage. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0300",
+    "category": "engine",
+    "technical": "Random/Multiple Cylinder Misfire Detected",
+    "title": "The engine is misfiring",
+    "plain": "Fuel is not burning properly in more than one cylinder, so the engine shakes and loses power.",
+    "severity": "CRITICAL",
+    "safeToDrive": false,
+    "urgency": "NOW",
+    "causes": [
+      "Worn spark plugs",
+      "Weak ignition coils",
+      "A fuel supply problem"
+    ],
+    "action": "Avoid hard acceleration. If the engine light is flashing, stop and call a mechanic.",
+    "costMin": 3000,
+    "costMax": 20000,
+    "part": "Spark plugs and coils",
+    "mechanicNote": "P0300 stored: Random/Multiple Cylinder Misfire Detected. Please confirm the fault with a scan tool and check for: worn spark plugs; weak ignition coils; a fuel supply problem. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0301",
+    "category": "engine",
+    "technical": "Cylinder 1 Misfire Detected",
+    "title": "Cylinder 1 is misfiring",
+    "plain": "One of the engine’s cylinders is not burning fuel properly. You may feel shaking or weak acceleration.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A worn spark plug",
+      "A failed ignition coil",
+      "A blocked injector"
+    ],
+    "action": "Drive gently and have it fixed this week.",
+    "costMin": 2000,
+    "costMax": 12000,
+    "part": "Spark plug or coil, cylinder 1",
+    "mechanicNote": "P0301 stored: Cylinder 1 Misfire Detected. Please confirm the fault with a scan tool and check for: a worn spark plug; a failed ignition coil; a blocked injector. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0302",
+    "category": "engine",
+    "technical": "Cylinder 2 Misfire Detected",
+    "title": "Cylinder 2 is misfiring",
+    "plain": "One of the engine’s cylinders is not burning fuel properly. You may feel shaking or weak acceleration.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A worn spark plug",
+      "A failed ignition coil",
+      "A blocked injector"
+    ],
+    "action": "Drive gently and have it fixed this week.",
+    "costMin": 2000,
+    "costMax": 12000,
+    "part": "Spark plug or coil, cylinder 2",
+    "mechanicNote": "P0302 stored: Cylinder 2 Misfire Detected. Please confirm the fault with a scan tool and check for: a worn spark plug; a failed ignition coil; a blocked injector. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0303",
+    "category": "engine",
+    "technical": "Cylinder 3 Misfire Detected",
+    "title": "Cylinder 3 is misfiring",
+    "plain": "One of the engine’s cylinders is not burning fuel properly. You may feel shaking or weak acceleration.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A worn spark plug",
+      "A failed ignition coil",
+      "A blocked injector"
+    ],
+    "action": "Drive gently and have it fixed this week.",
+    "costMin": 2000,
+    "costMax": 12000,
+    "part": "Spark plug or coil, cylinder 3",
+    "mechanicNote": "P0303 stored: Cylinder 3 Misfire Detected. Please confirm the fault with a scan tool and check for: a worn spark plug; a failed ignition coil; a blocked injector. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0304",
+    "category": "engine",
+    "technical": "Cylinder 4 Misfire Detected",
+    "title": "Cylinder 4 is misfiring",
+    "plain": "One of the engine’s cylinders is not burning fuel properly. You may feel shaking or weak acceleration.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A worn spark plug",
+      "A failed ignition coil",
+      "A blocked injector"
+    ],
+    "action": "Drive gently and have it fixed this week.",
+    "costMin": 2000,
+    "costMax": 12000,
+    "part": "Spark plug or coil, cylinder 4",
+    "mechanicNote": "P0304 stored: Cylinder 4 Misfire Detected. Please confirm the fault with a scan tool and check for: a worn spark plug; a failed ignition coil; a blocked injector. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0219",
+    "category": "engine",
+    "technical": "Engine Overspeed Condition",
+    "title": "The engine spun too fast",
+    "plain": "The engine went past its maximum safe speed, which can damage internal parts.",
+    "severity": "CRITICAL",
+    "safeToDrive": false,
+    "urgency": "NOW",
+    "causes": [
+      "Shifting into too low a gear",
+      "Holding the accelerator down too long",
+      "A gearbox that is slipping"
+    ],
+    "action": "Ease off the accelerator straight away. Have the engine checked if you hear new noises.",
+    "costMin": 2000,
+    "costMax": 30000,
+    "part": "Engine or gearbox",
+    "mechanicNote": "P0219 stored: Engine Overspeed Condition. Please confirm the fault with a scan tool and check for: shifting into too low a gear; holding the accelerator down too long; a gearbox that is slipping. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0325",
+    "category": "engine",
+    "technical": "Knock Sensor 1 Circuit (Bank 1)",
+    "title": "The knock sensor has a fault",
+    "plain": "The sensor that listens for harmful engine knocking is not working, so the engine may run with less power to protect itself.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A failed knock sensor",
+      "A damaged wire",
+      "A loose sensor"
+    ],
+    "action": "Use good quality fuel, avoid hard acceleration and book a check.",
+    "costMin": 4000,
+    "costMax": 14000,
+    "part": "Knock sensor",
+    "mechanicNote": "P0325 stored: Knock Sensor 1 Circuit (Bank 1). Please confirm the fault with a scan tool and check for: a failed knock sensor; a damaged wire; a loose sensor. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0335",
+    "category": "engine",
+    "technical": "Crankshaft Position Sensor A Circuit",
+    "title": "The engine timing sensor has a fault",
+    "plain": "The car uses this sensor to know when to fire the spark plugs. If it fails, the engine can cut out or refuse to start.",
+    "severity": "CRITICAL",
+    "safeToDrive": false,
+    "urgency": "NOW",
+    "causes": [
+      "A failed crankshaft sensor",
+      "A damaged wire",
+      "A damaged toothed ring"
+    ],
+    "action": "The engine could stop without warning. Avoid fast roads and get it fixed right away.",
+    "costMin": 4000,
+    "costMax": 15000,
+    "part": "Crankshaft position sensor",
+    "mechanicNote": "P0335 stored: Crankshaft Position Sensor A Circuit. Please confirm the fault with a scan tool and check for: a failed crankshaft sensor; a damaged wire; a damaged toothed ring. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0340",
+    "category": "engine",
+    "technical": "Camshaft Position Sensor A Circuit (Bank 1)",
+    "title": "The camshaft sensor has a fault",
+    "plain": "The engine is struggling to time its fuel and spark, so it may start slowly or run roughly.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A failed camshaft sensor",
+      "A damaged wire",
+      "A worn timing belt or chain"
+    ],
+    "action": "Drive gently and have it checked this week.",
+    "costMin": 3500,
+    "costMax": 14000,
+    "part": "Camshaft position sensor",
+    "mechanicNote": "P0340 stored: Camshaft Position Sensor A Circuit (Bank 1). Please confirm the fault with a scan tool and check for: a failed camshaft sensor; a damaged wire; a worn timing belt or chain. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0011",
+    "category": "engine",
+    "technical": "Camshaft Position A Timing Over-Advanced (Bank 1)",
+    "title": "The engine valve timing is off",
+    "plain": "The engine’s valves are opening too early, which causes rough running and higher fuel use.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "Dirty or low oil",
+      "A stuck oil control valve",
+      "A worn timing chain"
+    ],
+    "action": "Check the oil level and condition, and book a check this week.",
+    "costMin": 4000,
+    "costMax": 25000,
+    "part": "Oil control valve",
+    "mechanicNote": "P0011 stored: Camshaft Position A Timing Over-Advanced (Bank 1). Please confirm the fault with a scan tool and check for: dirty or low oil; a stuck oil control valve; a worn timing chain. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0016",
+    "category": "engine",
+    "technical": "Crankshaft/Camshaft Position Correlation (Bank 1 Sensor A)",
+    "title": "Engine parts are out of step",
+    "plain": "Two main engine shafts are not turning in step. If it gets worse, the engine can be badly damaged.",
+    "severity": "CRITICAL",
+    "safeToDrive": false,
+    "urgency": "NOW",
+    "causes": [
+      "A stretched timing chain",
+      "A timing belt that has slipped",
+      "A faulty sensor"
+    ],
+    "action": "Avoid driving. Have the car towed and the timing checked.",
+    "costMin": 8000,
+    "costMax": 60000,
+    "part": "Timing chain or belt",
+    "mechanicNote": "P0016 stored: Crankshaft/Camshaft Position Correlation (Bank 1 Sensor A). Please confirm the fault with a scan tool and check for: a stretched timing chain; a timing belt that has slipped; a faulty sensor. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0505",
+    "category": "engine",
+    "technical": "Idle Air Control System",
+    "title": "The engine idles unevenly",
+    "plain": "The car is struggling to keep a steady engine speed when you are not pressing the accelerator.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A dirty idle valve",
+      "An air leak",
+      "A dirty throttle"
+    ],
+    "action": "Safe for short trips. Have the throttle and idle valve cleaned.",
+    "costMin": 2000,
+    "costMax": 9000,
+    "part": "Idle air control valve",
+    "mechanicNote": "P0505 stored: Idle Air Control System. Please confirm the fault with a scan tool and check for: a dirty idle valve; an air leak; a dirty throttle. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0507",
+    "category": "engine",
+    "technical": "Idle Air Control System RPM Higher Than Expected",
+    "title": "The engine idles too fast",
+    "plain": "The engine runs faster than it should when the car is standing still.",
+    "severity": "INFORMATIONAL",
+    "safeToDrive": true,
+    "urgency": "NEXT_SERVICE",
+    "causes": [
+      "An air leak",
+      "A dirty throttle",
+      "A sticking idle valve"
+    ],
+    "action": "Keep your foot on the brake when stopped and mention it at your next service.",
+    "costMin": 2000,
+    "costMax": 8000,
+    "part": "Throttle body",
+    "mechanicNote": "P0507 stored: Idle Air Control System RPM Higher Than Expected. Please confirm the fault with a scan tool and check for: an air leak; a dirty throttle; a sticking idle valve. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0217",
+    "category": "cooling",
+    "technical": "Engine Coolant Over Temperature Condition",
+    "title": "Engine is too hot",
+    "plain": "Your engine is hotter than it can safely handle. If you keep driving, parts can warp or crack and the engine may be ruined.",
+    "severity": "CRITICAL",
+    "safeToDrive": false,
+    "urgency": "NOW",
+    "causes": [
+      "Not enough coolant, often from a leak",
+      "The radiator fan is not working",
+      "The thermostat is stuck closed"
+    ],
+    "action": "Pull over safely and switch off the engine. Wait at least 30 minutes before checking the coolant. Never open the radiator cap while it is hot.",
+    "costMin": 3000,
+    "costMax": 35000,
+    "part": "Coolant, thermostat or radiator fan",
+    "mechanicNote": "P0217 stored with live coolant temperature above limits. Please pressure-test the cooling system for leaks, check fan operation and thermostat opening, then inspect the water pump. Check for head gasket damage before returning the car to use."
+  },
+  {
+    "code": "P0128",
+    "category": "cooling",
+    "technical": "Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature)",
+    "title": "Engine is running too cold",
+    "plain": "Your engine is not warming up to its proper temperature. This is the opposite of overheating. It is not dangerous, but it wastes fuel and wears the engine faster.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "The thermostat is stuck open",
+      "The coolant level is low",
+      "A faulty temperature sensor"
+    ],
+    "action": "You can keep driving. Have the thermostat checked this week.",
+    "costMin": 2000,
+    "costMax": 6000,
+    "part": "Thermostat",
+    "mechanicNote": "P0128 stored: Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature). Please confirm the fault with a scan tool and check for: the thermostat is stuck open; the coolant level is low; a faulty temperature sensor. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0115",
+    "category": "cooling",
+    "technical": "Engine Coolant Temperature Sensor 1 Circuit",
+    "title": "The engine temperature sensor has a fault",
+    "plain": "The car cannot tell how hot the engine is, so it may not warn you if it overheats.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A failed temperature sensor",
+      "A damaged wire",
+      "A loose plug"
+    ],
+    "action": "Watch for steam or a hot smell, and have the sensor replaced this week.",
+    "costMin": 1500,
+    "costMax": 5000,
+    "part": "Coolant temperature sensor",
+    "mechanicNote": "P0115 stored: Engine Coolant Temperature Sensor 1 Circuit. Please confirm the fault with a scan tool and check for: a failed temperature sensor; a damaged wire; a loose plug. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0116",
+    "category": "cooling",
+    "technical": "Engine Coolant Temperature Sensor 1 Range/Performance",
+    "title": "Engine temperature readings look wrong",
+    "plain": "The engine temperature reading does not change the way it should.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A weak temperature sensor",
+      "A stuck thermostat",
+      "Low coolant"
+    ],
+    "action": "Check the coolant when the engine is cold and book a check this week.",
+    "costMin": 1500,
+    "costMax": 7000,
+    "part": "Coolant temperature sensor",
+    "mechanicNote": "P0116 stored: Engine Coolant Temperature Sensor 1 Range/Performance. Please confirm the fault with a scan tool and check for: a weak temperature sensor; a stuck thermostat; low coolant. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0117",
+    "category": "cooling",
+    "technical": "Engine Coolant Temperature Sensor 1 Circuit Low",
+    "title": "The temperature sensor signal is too low",
+    "plain": "The temperature sensor is sending a signal that usually points to a wiring fault.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A short in the wiring",
+      "A failed sensor",
+      "A damaged connector"
+    ],
+    "action": "Have the sensor and wiring tested this week.",
+    "costMin": 1500,
+    "costMax": 5000,
+    "part": "Coolant temperature sensor",
+    "mechanicNote": "P0117 stored: Engine Coolant Temperature Sensor 1 Circuit Low. Please confirm the fault with a scan tool and check for: a short in the wiring; a failed sensor; a damaged connector. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0118",
+    "category": "cooling",
+    "technical": "Engine Coolant Temperature Sensor 1 Circuit High",
+    "title": "The temperature sensor signal is too high",
+    "plain": "The temperature sensor is sending a signal that usually points to a broken wire or loose plug.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A broken wire",
+      "A loose plug",
+      "A failed sensor"
+    ],
+    "action": "Have the sensor and wiring tested this week.",
+    "costMin": 1500,
+    "costMax": 5000,
+    "part": "Coolant temperature sensor",
+    "mechanicNote": "P0118 stored: Engine Coolant Temperature Sensor 1 Circuit High. Please confirm the fault with a scan tool and check for: a broken wire; a loose plug; a failed sensor. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0125",
+    "category": "cooling",
+    "technical": "Insufficient Coolant Temperature for Closed Loop Fuel Control",
+    "title": "The engine takes too long to warm up",
+    "plain": "The engine stays cold for too long, so it uses more fuel than it should.",
+    "severity": "INFORMATIONAL",
+    "safeToDrive": true,
+    "urgency": "NEXT_SERVICE",
+    "causes": [
+      "The thermostat is stuck open",
+      "Low coolant",
+      "A weak temperature sensor"
+    ],
+    "action": "Safe to drive. Have the thermostat checked at your next service.",
+    "costMin": 2000,
+    "costMax": 6000,
+    "part": "Thermostat",
+    "mechanicNote": "P0125 stored: Insufficient Coolant Temperature for Closed Loop Fuel Control. Please confirm the fault with a scan tool and check for: the thermostat is stuck open; low coolant; a weak temperature sensor. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0480",
+    "category": "cooling",
+    "technical": "Fan 1 Control Circuit",
+    "title": "The radiator fan may not turn on",
+    "plain": "The fan that cools your engine in slow traffic has an electrical fault, so the engine could overheat when you are not moving.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A failed fan relay",
+      "A burnt-out fan motor",
+      "A blown fuse"
+    ],
+    "action": "Avoid traffic jams and watch the temperature gauge. Get it fixed this week.",
+    "costMin": 2000,
+    "costMax": 18000,
+    "part": "Radiator fan or relay",
+    "mechanicNote": "P0480 stored: Fan 1 Control Circuit. Please confirm the fault with a scan tool and check for: a failed fan relay; a burnt-out fan motor; a blown fuse. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0481",
+    "category": "cooling",
+    "technical": "Fan 2 Control Circuit",
+    "title": "The second cooling fan has a fault",
+    "plain": "The second radiator fan, often used with the AC, may not be working.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A failed fan relay",
+      "A burnt-out fan motor",
+      "Damaged wiring"
+    ],
+    "action": "Use the AC less and watch the temperature gauge until it is fixed.",
+    "costMin": 2000,
+    "costMax": 18000,
+    "part": "Radiator fan or relay",
+    "mechanicNote": "P0481 stored: Fan 2 Control Circuit. Please confirm the fault with a scan tool and check for: a failed fan relay; a burnt-out fan motor; damaged wiring. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0562",
+    "category": "electrical",
+    "technical": "System Voltage Low",
+    "title": "Battery is losing power",
+    "plain": "Your car is using more electricity than it is making. When the battery runs out, the engine and lights can switch off.",
+    "severity": "CRITICAL",
+    "safeToDrive": false,
+    "urgency": "NOW",
+    "causes": [
+      "The alternator is not charging the battery",
+      "The battery is old",
+      "A loose or dirty battery cable"
+    ],
+    "action": "Turn off the AC, radio and other extras. Stop somewhere safe and do not switch the engine off until you are there, because it may not start again.",
+    "costMin": 4000,
+    "costMax": 35000,
+    "part": "Alternator or battery",
+    "mechanicNote": "P0562 stored with falling system voltage while running. Please measure charging voltage at the battery, load-test the battery, then check the alternator belt, output, voltage regulator and ground connections."
+  },
+  {
+    "code": "P0563",
+    "category": "electrical",
+    "technical": "System Voltage High",
+    "title": "The battery is being overcharged",
+    "plain": "The charging system is sending too much power, which can damage the battery and electronics.",
+    "severity": "WARNING",
+    "safeToDrive": false,
+    "urgency": "NOW",
+    "causes": [
+      "A faulty voltage regulator",
+      "A failing alternator",
+      "A bad battery connection"
+    ],
+    "action": "Drive only as far as the nearest mechanic.",
+    "costMin": 5000,
+    "costMax": 30000,
+    "part": "Alternator regulator",
+    "mechanicNote": "P0563 stored: System Voltage High. Please confirm the fault with a scan tool and check for: a faulty voltage regulator; a failing alternator; a bad battery connection. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0560",
+    "category": "electrical",
+    "technical": "System Voltage",
+    "title": "The car’s power supply is unstable",
+    "plain": "The electrical power in your car keeps going up and down.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A weak battery",
+      "Loose battery cables",
+      "A worn alternator"
+    ],
+    "action": "Check that the battery cables are tight and have the battery tested this week.",
+    "costMin": 1000,
+    "costMax": 30000,
+    "part": "Battery or alternator",
+    "mechanicNote": "P0560 stored: System Voltage. Please confirm the fault with a scan tool and check for: a weak battery; loose battery cables; a worn alternator. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0620",
+    "category": "electrical",
+    "technical": "Generator Control Circuit",
+    "title": "The battery charger has a control fault",
+    "plain": "The car cannot properly control the part that charges the battery.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A failing alternator",
+      "Damaged wiring",
+      "A faulty control unit"
+    ],
+    "action": "Avoid night driving and have the charging system tested soon.",
+    "costMin": 5000,
+    "costMax": 30000,
+    "part": "Alternator",
+    "mechanicNote": "P0620 stored: Generator Control Circuit. Please confirm the fault with a scan tool and check for: a failing alternator; damaged wiring; a faulty control unit. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0622",
+    "category": "electrical",
+    "technical": "Generator Field Control Circuit",
+    "title": "The battery may not be charging",
+    "plain": "A fault inside the charging system can stop the battery from refilling while you drive.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A failing alternator",
+      "A damaged wire",
+      "A worn voltage regulator"
+    ],
+    "action": "Switch off extras you do not need and have it tested this week.",
+    "costMin": 5000,
+    "costMax": 30000,
+    "part": "Alternator",
+    "mechanicNote": "P0622 stored: Generator Field Control Circuit. Please confirm the fault with a scan tool and check for: a failing alternator; a damaged wire; a worn voltage regulator. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0615",
+    "category": "electrical",
+    "technical": "Starter Relay Circuit",
+    "title": "The car may not start",
+    "plain": "The switch that powers the starter motor has an electrical fault.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A failed starter relay",
+      "A worn ignition switch",
+      "Damaged wiring"
+    ],
+    "action": "Safe to drive, but the car may not start next time. Have it checked soon.",
+    "costMin": 1500,
+    "costMax": 12000,
+    "part": "Starter relay",
+    "mechanicNote": "P0615 stored: Starter Relay Circuit. Please confirm the fault with a scan tool and check for: a failed starter relay; a worn ignition switch; damaged wiring. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0601",
+    "category": "electrical",
+    "technical": "Internal Control Module Memory Check Sum Error",
+    "title": "The car’s main computer has a memory fault",
+    "plain": "The computer that runs the engine found an error in its own memory.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A failing engine computer",
+      "Low battery voltage",
+      "An interrupted software update"
+    ],
+    "action": "If the car runs normally, drive gently to a mechanic this week.",
+    "costMin": 8000,
+    "costMax": 70000,
+    "part": "Engine control unit",
+    "mechanicNote": "P0601 stored: Internal Control Module Memory Check Sum Error. Please confirm the fault with a scan tool and check for: a failing engine computer; low battery voltage; an interrupted software update. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0606",
+    "category": "electrical",
+    "technical": "ECM/PCM Processor",
+    "title": "The car’s main computer has a fault",
+    "plain": "The computer that runs the engine is not working correctly, so the car may behave unpredictably.",
+    "severity": "CRITICAL",
+    "safeToDrive": false,
+    "urgency": "NOW",
+    "causes": [
+      "A failing engine computer",
+      "Water damage",
+      "A poor ground connection"
+    ],
+    "action": "Avoid driving until a mechanic has checked it.",
+    "costMin": 10000,
+    "costMax": 80000,
+    "part": "Engine control unit",
+    "mechanicNote": "P0606 stored: ECM/PCM Processor. Please confirm the fault with a scan tool and check for: a failing engine computer; water damage; a poor ground connection. Test the wiring before replacing parts."
+  },
+  {
+    "code": "U0100",
+    "category": "electrical",
+    "technical": "Lost Communication With ECM/PCM A",
+    "title": "The car’s computers cannot talk to each other",
+    "plain": "Other parts of the car have lost contact with the engine computer. The car may stop or not start.",
+    "severity": "CRITICAL",
+    "safeToDrive": false,
+    "urgency": "NOW",
+    "causes": [
+      "Damaged data wiring",
+      "A loose plug",
+      "A failed engine computer"
+    ],
+    "action": "Stop somewhere safe and call a mechanic.",
+    "costMin": 3000,
+    "costMax": 60000,
+    "part": "Data network wiring",
+    "mechanicNote": "U0100 stored: Lost Communication With ECM/PCM A. Please confirm the fault with a scan tool and check for: damaged data wiring; a loose plug; a failed engine computer. Test the wiring before replacing parts."
+  },
+  {
+    "code": "U0121",
+    "category": "electrical",
+    "technical": "Lost Communication With ABS Control Module",
+    "title": "The anti-lock brakes are offline",
+    "plain": "The car has lost contact with the anti-lock brake computer. Normal brakes should still work.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "Damaged data wiring",
+      "A blown fuse",
+      "A failed ABS unit"
+    ],
+    "action": "Leave extra space when braking, especially in the rain, and get it fixed this week.",
+    "costMin": 3000,
+    "costMax": 45000,
+    "part": "ABS control unit",
+    "mechanicNote": "U0121 stored: Lost Communication With ABS Control Module. Please confirm the fault with a scan tool and check for: damaged data wiring; a blown fuse; a failed ABS unit. Test the wiring before replacing parts."
+  },
+  {
+    "code": "B0001",
+    "category": "electrical",
+    "technical": "Driver Frontal Stage 1 Deployment Control",
+    "title": "The driver’s airbag has a fault",
+    "plain": "The driver’s airbag may not open in a crash.",
+    "severity": "CRITICAL",
+    "safeToDrive": false,
+    "urgency": "NOW",
+    "causes": [
+      "A loose plug under the seat or steering wheel",
+      "A worn steering wheel connector",
+      "A failed airbag unit"
+    ],
+    "action": "Have it repaired by an airbag specialist before your next long trip.",
+    "costMin": 5000,
+    "costMax": 50000,
+    "part": "Airbag connector",
+    "mechanicNote": "B0001 stored: Driver Frontal Stage 1 Deployment Control. Please confirm the fault with a scan tool and check for: a loose plug under the seat or steering wheel; a worn steering wheel connector; a failed airbag unit. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0101",
+    "category": "fuel",
+    "technical": "Mass or Volume Air Flow A Circuit Range/Performance",
+    "title": "Engine is struggling to breathe",
+    "plain": "The air reaching your engine does not match what it needs, so it has to work much harder. Pushing on can overheat it.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "The air filter is blocked",
+      "The air flow sensor is dirty",
+      "There is a leak in the air pipe"
+    ],
+    "action": "Ease off the accelerator and let the engine rest. Have the air filter and air flow sensor checked.",
+    "costMin": 1000,
+    "costMax": 15000,
+    "part": "Air filter or air flow sensor",
+    "mechanicNote": "P0101 stored with high calculated load and low air flow. Please inspect the air filter and intake ducting for restriction or leaks, clean and test the MAF sensor, then check for exhaust restriction."
+  },
+  {
+    "code": "P0100",
+    "category": "fuel",
+    "technical": "Mass or Volume Air Flow A Circuit",
+    "title": "The air flow sensor has a fault",
+    "plain": "The car cannot measure how much air the engine is getting, so it guesses the fuel amount.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A failed air flow sensor",
+      "A loose plug",
+      "A damaged wire"
+    ],
+    "action": "Drive gently and have the sensor checked this week.",
+    "costMin": 3000,
+    "costMax": 15000,
+    "part": "Air flow sensor",
+    "mechanicNote": "P0100 stored: Mass or Volume Air Flow A Circuit. Please confirm the fault with a scan tool and check for: a failed air flow sensor; a loose plug; a damaged wire. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0102",
+    "category": "fuel",
+    "technical": "Mass or Volume Air Flow A Circuit Low",
+    "title": "The air flow reading is too low",
+    "plain": "The car thinks very little air is reaching the engine.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A dirty air flow sensor",
+      "A blocked air filter",
+      "A wiring fault"
+    ],
+    "action": "Check the air filter and have the sensor cleaned.",
+    "costMin": 1000,
+    "costMax": 15000,
+    "part": "Air flow sensor",
+    "mechanicNote": "P0102 stored: Mass or Volume Air Flow A Circuit Low. Please confirm the fault with a scan tool and check for: a dirty air flow sensor; a blocked air filter; a wiring fault. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0103",
+    "category": "fuel",
+    "technical": "Mass or Volume Air Flow A Circuit High",
+    "title": "The air flow reading is too high",
+    "plain": "The car thinks too much air is reaching the engine, so it may use extra fuel.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A failed air flow sensor",
+      "A short in the wiring",
+      "A poor ground connection"
+    ],
+    "action": "Have the sensor and its wiring tested this week.",
+    "costMin": 3000,
+    "costMax": 15000,
+    "part": "Air flow sensor",
+    "mechanicNote": "P0103 stored: Mass or Volume Air Flow A Circuit High. Please confirm the fault with a scan tool and check for: a failed air flow sensor; a short in the wiring; a poor ground connection. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0110",
+    "category": "fuel",
+    "technical": "Intake Air Temperature Sensor 1 Circuit",
+    "title": "The air temperature sensor has a fault",
+    "plain": "The sensor that measures incoming air temperature is not working. Fuel use may go up slightly.",
+    "severity": "INFORMATIONAL",
+    "safeToDrive": true,
+    "urgency": "NEXT_SERVICE",
+    "causes": [
+      "A failed sensor",
+      "A loose plug",
+      "A damaged wire"
+    ],
+    "action": "Safe to drive. Have it replaced at your next service.",
+    "costMin": 1500,
+    "costMax": 6000,
+    "part": "Intake air temperature sensor",
+    "mechanicNote": "P0110 stored: Intake Air Temperature Sensor 1 Circuit. Please confirm the fault with a scan tool and check for: a failed sensor; a loose plug; a damaged wire. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0111",
+    "category": "fuel",
+    "technical": "Intake Air Temperature Sensor 1 Circuit Range/Performance",
+    "title": "Incoming air temperature looks wrong",
+    "plain": "The temperature reading for air entering the engine is not what the car expects. Very hot air lowers engine power.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "Hot air drawn from the engine bay",
+      "A loose air pipe",
+      "A weak sensor"
+    ],
+    "action": "Avoid hard acceleration in slow traffic and have the air pipes checked.",
+    "costMin": 1000,
+    "costMax": 7000,
+    "part": "Air intake pipe or sensor",
+    "mechanicNote": "P0111 stored: Intake Air Temperature Sensor 1 Circuit Range/Performance. Please confirm the fault with a scan tool and check for: hot air drawn from the engine bay; a loose air pipe; a weak sensor. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0113",
+    "category": "fuel",
+    "technical": "Intake Air Temperature Sensor 1 Circuit High",
+    "title": "The air temperature sensor signal is wrong",
+    "plain": "The sensor for incoming air is sending a signal that usually means a broken wire or loose plug.",
+    "severity": "INFORMATIONAL",
+    "safeToDrive": true,
+    "urgency": "NEXT_SERVICE",
+    "causes": [
+      "An unplugged sensor",
+      "A broken wire",
+      "A failed sensor"
+    ],
+    "action": "Safe to drive. Have it checked at your next service.",
+    "costMin": 1500,
+    "costMax": 6000,
+    "part": "Intake air temperature sensor",
+    "mechanicNote": "P0113 stored: Intake Air Temperature Sensor 1 Circuit High. Please confirm the fault with a scan tool and check for: an unplugged sensor; a broken wire; a failed sensor. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0106",
+    "category": "fuel",
+    "technical": "Manifold Absolute Pressure Sensor Range/Performance",
+    "title": "The engine air pressure sensor looks wrong",
+    "plain": "The reading for air pressure inside the engine does not make sense, so the car may hesitate.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "An air leak",
+      "A dirty or failed sensor",
+      "A cracked hose"
+    ],
+    "action": "Drive gently and have the hoses checked this week.",
+    "costMin": 2000,
+    "costMax": 10000,
+    "part": "Air pressure sensor",
+    "mechanicNote": "P0106 stored: Manifold Absolute Pressure Sensor Range/Performance. Please confirm the fault with a scan tool and check for: an air leak; a dirty or failed sensor; a cracked hose. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0121",
+    "category": "fuel",
+    "technical": "Throttle/Pedal Position Sensor A Circuit Range/Performance",
+    "title": "The accelerator response is uneven",
+    "plain": "The part that measures how far the throttle is open is giving odd readings, so the car may jerk or hesitate.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A worn throttle sensor",
+      "A dirty throttle",
+      "A wiring fault"
+    ],
+    "action": "Leave extra space to the car ahead and have it checked this week.",
+    "costMin": 3000,
+    "costMax": 15000,
+    "part": "Throttle position sensor",
+    "mechanicNote": "P0121 stored: Throttle/Pedal Position Sensor A Circuit Range/Performance. Please confirm the fault with a scan tool and check for: a worn throttle sensor; a dirty throttle; a wiring fault. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P2135",
+    "category": "fuel",
+    "technical": "Throttle/Pedal Position Sensor A/B Voltage Correlation",
+    "title": "The accelerator may not respond properly",
+    "plain": "Two sensors that should agree about the accelerator do not. The car may limit its own speed to stay safe.",
+    "severity": "CRITICAL",
+    "safeToDrive": false,
+    "urgency": "NOW",
+    "causes": [
+      "A failed throttle body",
+      "A worn pedal sensor",
+      "A wiring fault"
+    ],
+    "action": "Pull over safely. If the car has gone into slow mode, call a mechanic.",
+    "costMin": 8000,
+    "costMax": 35000,
+    "part": "Throttle body",
+    "mechanicNote": "P2135 stored: Throttle/Pedal Position Sensor A/B Voltage Correlation. Please confirm the fault with a scan tool and check for: a failed throttle body; a worn pedal sensor; a wiring fault. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0171",
+    "category": "fuel",
+    "technical": "System Too Lean (Bank 1)",
+    "title": "The engine is getting too much air or too little fuel",
+    "plain": "The fuel mix is too weak, which causes hesitation and can overheat engine parts over time.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "An air leak",
+      "A dirty air flow sensor",
+      "A weak fuel pump"
+    ],
+    "action": "Drive gently and have it checked this week.",
+    "costMin": 2000,
+    "costMax": 18000,
+    "part": "Air hose or air flow sensor",
+    "mechanicNote": "P0171 stored: System Too Lean (Bank 1). Please confirm the fault with a scan tool and check for: an air leak; a dirty air flow sensor; a weak fuel pump. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0174",
+    "category": "fuel",
+    "technical": "System Too Lean (Bank 2)",
+    "title": "One side of the engine is short of fuel",
+    "plain": "The fuel mix on one side of the engine is too weak.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "An air leak",
+      "A dirty air flow sensor",
+      "Blocked injectors"
+    ],
+    "action": "Drive gently and have it checked this week.",
+    "costMin": 2000,
+    "costMax": 18000,
+    "part": "Air hose or injectors",
+    "mechanicNote": "P0174 stored: System Too Lean (Bank 2). Please confirm the fault with a scan tool and check for: an air leak; a dirty air flow sensor; blocked injectors. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0172",
+    "category": "fuel",
+    "technical": "System Too Rich (Bank 1)",
+    "title": "The engine is burning too much fuel",
+    "plain": "Too much fuel is going into the engine. You may smell petrol or see black smoke.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A leaking injector",
+      "A blocked air filter",
+      "A faulty oxygen sensor"
+    ],
+    "action": "Check the air filter and have it looked at this week. Stop if the petrol smell is strong.",
+    "costMin": 1000,
+    "costMax": 18000,
+    "part": "Injector or oxygen sensor",
+    "mechanicNote": "P0172 stored: System Too Rich (Bank 1). Please confirm the fault with a scan tool and check for: a leaking injector; a blocked air filter; a faulty oxygen sensor. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0201",
+    "category": "fuel",
+    "technical": "Injector Circuit/Open (Cylinder 1)",
+    "title": "A fuel injector is not working",
+    "plain": "One cylinder is not getting fuel properly, so the engine will shake and feel weak.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A failed injector",
+      "A broken wire",
+      "A loose plug"
+    ],
+    "action": "Drive gently and only for short trips until it is fixed.",
+    "costMin": 3000,
+    "costMax": 15000,
+    "part": "Fuel injector, cylinder 1",
+    "mechanicNote": "P0201 stored: Injector Circuit/Open (Cylinder 1). Please confirm the fault with a scan tool and check for: a failed injector; a broken wire; a loose plug. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0230",
+    "category": "fuel",
+    "technical": "Fuel Pump Primary Circuit",
+    "title": "The fuel pump has an electrical fault",
+    "plain": "The pump that sends fuel to the engine may stop working, and the car would stop with it.",
+    "severity": "CRITICAL",
+    "safeToDrive": false,
+    "urgency": "NOW",
+    "causes": [
+      "A failed fuel pump relay",
+      "A blown fuse",
+      "A failing fuel pump"
+    ],
+    "action": "Avoid fast roads and get it checked today.",
+    "costMin": 2000,
+    "costMax": 22000,
+    "part": "Fuel pump or relay",
+    "mechanicNote": "P0230 stored: Fuel Pump Primary Circuit. Please confirm the fault with a scan tool and check for: a failed fuel pump relay; a blown fuse; a failing fuel pump. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0087",
+    "category": "fuel",
+    "technical": "Fuel Rail/System Pressure Too Low",
+    "title": "The engine is not getting enough fuel",
+    "plain": "Fuel pressure is too low, so the car may lose power or stop.",
+    "severity": "CRITICAL",
+    "safeToDrive": false,
+    "urgency": "NOW",
+    "causes": [
+      "A blocked fuel filter",
+      "A weak fuel pump",
+      "A fuel leak"
+    ],
+    "action": "If you smell petrol, stop and switch off the engine. Otherwise go straight to a mechanic.",
+    "costMin": 2500,
+    "costMax": 28000,
+    "part": "Fuel filter or pump",
+    "mechanicNote": "P0087 stored: Fuel Rail/System Pressure Too Low. Please confirm the fault with a scan tool and check for: a blocked fuel filter; a weak fuel pump; a fuel leak. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0299",
+    "category": "fuel",
+    "technical": "Turbocharger/Supercharger A Underboost Condition",
+    "title": "The turbo is weak",
+    "plain": "The turbo is not adding enough air, so the car feels slow.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A loose or split air hose",
+      "A sticking turbo valve",
+      "A worn turbo"
+    ],
+    "action": "Avoid hard acceleration and have the hoses checked this week.",
+    "costMin": 3000,
+    "costMax": 90000,
+    "part": "Turbo hose or turbo",
+    "mechanicNote": "P0299 stored: Turbocharger/Supercharger A Underboost Condition. Please confirm the fault with a scan tool and check for: a loose or split air hose; a sticking turbo valve; a worn turbo. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0420",
+    "category": "exhaust",
+    "technical": "Catalyst System Efficiency Below Threshold (Bank 1)",
+    "title": "The exhaust cleaner is worn",
+    "plain": "The part that cleans your exhaust gases is not working well. The car drives normally but pollutes more.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "NEXT_SERVICE",
+    "causes": [
+      "A worn catalytic converter",
+      "A faulty oxygen sensor",
+      "An exhaust leak"
+    ],
+    "action": "Safe to drive. Have the oxygen sensors checked before replacing the converter.",
+    "costMin": 5000,
+    "costMax": 90000,
+    "part": "Catalytic converter",
+    "mechanicNote": "P0420 stored: Catalyst System Efficiency Below Threshold (Bank 1). Please confirm the fault with a scan tool and check for: a worn catalytic converter; a faulty oxygen sensor; an exhaust leak. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0430",
+    "category": "exhaust",
+    "technical": "Catalyst System Efficiency Below Threshold (Bank 2)",
+    "title": "The second exhaust cleaner is worn",
+    "plain": "The exhaust cleaner on the other side of the engine is not working well.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "NEXT_SERVICE",
+    "causes": [
+      "A worn catalytic converter",
+      "A faulty oxygen sensor",
+      "An exhaust leak"
+    ],
+    "action": "Safe to drive. Have it checked at your next service.",
+    "costMin": 5000,
+    "costMax": 90000,
+    "part": "Catalytic converter",
+    "mechanicNote": "P0430 stored: Catalyst System Efficiency Below Threshold (Bank 2). Please confirm the fault with a scan tool and check for: a worn catalytic converter; a faulty oxygen sensor; an exhaust leak. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0401",
+    "category": "exhaust",
+    "technical": "Exhaust Gas Recirculation A Flow Insufficient Detected",
+    "title": "Exhaust recycling is blocked",
+    "plain": "A system that lowers pollution by reusing some exhaust gas is blocked.",
+    "severity": "INFORMATIONAL",
+    "safeToDrive": true,
+    "urgency": "NEXT_SERVICE",
+    "causes": [
+      "Carbon build-up",
+      "A stuck valve",
+      "A blocked pipe"
+    ],
+    "action": "Safe to drive. Ask for it to be cleaned at your next service.",
+    "costMin": 2500,
+    "costMax": 15000,
+    "part": "Exhaust recycling valve",
+    "mechanicNote": "P0401 stored: Exhaust Gas Recirculation A Flow Insufficient Detected. Please confirm the fault with a scan tool and check for: carbon build-up; a stuck valve; a blocked pipe. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0442",
+    "category": "exhaust",
+    "technical": "Evaporative Emission System Leak Detected (Small Leak)",
+    "title": "There is a small fuel vapour leak",
+    "plain": "A little petrol vapour is escaping. It does not affect how the car drives.",
+    "severity": "INFORMATIONAL",
+    "safeToDrive": true,
+    "urgency": "NEXT_SERVICE",
+    "causes": [
+      "A loose fuel cap",
+      "A small crack in a hose",
+      "A worn seal"
+    ],
+    "action": "Tighten the fuel cap. If the light stays on, mention it at your next service.",
+    "costMin": 500,
+    "costMax": 8000,
+    "part": "Fuel cap or hose",
+    "mechanicNote": "P0442 stored: Evaporative Emission System Leak Detected (Small Leak). Please confirm the fault with a scan tool and check for: a loose fuel cap; a small crack in a hose; a worn seal. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0455",
+    "category": "exhaust",
+    "technical": "Evaporative Emission System Leak Detected (Large Leak)",
+    "title": "There is a large fuel vapour leak",
+    "plain": "A lot of petrol vapour is escaping from the fuel system.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A missing or loose fuel cap",
+      "A disconnected hose",
+      "A stuck valve"
+    ],
+    "action": "Check the fuel cap now. If you smell petrol, park outdoors and call a mechanic.",
+    "costMin": 500,
+    "costMax": 12000,
+    "part": "Fuel cap or hose",
+    "mechanicNote": "P0455 stored: Evaporative Emission System Leak Detected (Large Leak). Please confirm the fault with a scan tool and check for: a missing or loose fuel cap; a disconnected hose; a stuck valve. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0457",
+    "category": "exhaust",
+    "technical": "Evaporative Emission System Leak Detected (Fuel Cap Loose/Off)",
+    "title": "The fuel cap is loose",
+    "plain": "The fuel cap was probably not closed after the last fill-up.",
+    "severity": "INFORMATIONAL",
+    "safeToDrive": true,
+    "urgency": "NEXT_SERVICE",
+    "causes": [
+      "A loose fuel cap",
+      "A worn cap seal",
+      "A missing cap"
+    ],
+    "action": "Stop when convenient and tighten the fuel cap until it clicks.",
+    "costMin": 0,
+    "costMax": 2000,
+    "part": "Fuel cap",
+    "mechanicNote": "P0457 stored: Evaporative Emission System Leak Detected (Fuel Cap Loose/Off). Please confirm the fault with a scan tool and check for: a loose fuel cap; a worn cap seal; a missing cap. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0131",
+    "category": "exhaust",
+    "technical": "O2 Sensor Circuit Low Voltage (Bank 1 Sensor 1)",
+    "title": "An exhaust sensor reading is too low",
+    "plain": "The sensor that helps balance fuel and air is giving a weak signal.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A worn oxygen sensor",
+      "An air leak",
+      "A wiring fault"
+    ],
+    "action": "Safe for normal driving. Have it checked this week to avoid wasting fuel.",
+    "costMin": 4000,
+    "costMax": 14000,
+    "part": "Oxygen sensor",
+    "mechanicNote": "P0131 stored: O2 Sensor Circuit Low Voltage (Bank 1 Sensor 1). Please confirm the fault with a scan tool and check for: a worn oxygen sensor; an air leak; a wiring fault. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0133",
+    "category": "exhaust",
+    "technical": "O2 Sensor Circuit Slow Response (Bank 1 Sensor 1)",
+    "title": "An exhaust sensor is slow",
+    "plain": "The sensor that helps balance fuel and air is reacting too slowly, so the car uses more fuel.",
+    "severity": "INFORMATIONAL",
+    "safeToDrive": true,
+    "urgency": "NEXT_SERVICE",
+    "causes": [
+      "An old oxygen sensor",
+      "An exhaust leak",
+      "Dirt on the sensor"
+    ],
+    "action": "Safe to drive. Replace the sensor at your next service.",
+    "costMin": 4000,
+    "costMax": 14000,
+    "part": "Oxygen sensor",
+    "mechanicNote": "P0133 stored: O2 Sensor Circuit Slow Response (Bank 1 Sensor 1). Please confirm the fault with a scan tool and check for: an old oxygen sensor; an exhaust leak; dirt on the sensor. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0135",
+    "category": "exhaust",
+    "technical": "O2 Sensor Heater Circuit (Bank 1 Sensor 1)",
+    "title": "An exhaust sensor heater has failed",
+    "plain": "The exhaust sensor takes too long to warm up, so the car uses more fuel at the start of a trip.",
+    "severity": "INFORMATIONAL",
+    "safeToDrive": true,
+    "urgency": "NEXT_SERVICE",
+    "causes": [
+      "A failed sensor heater",
+      "A blown fuse",
+      "A wiring fault"
+    ],
+    "action": "Safe to drive. Have it fixed at your next service.",
+    "costMin": 4000,
+    "costMax": 14000,
+    "part": "Oxygen sensor",
+    "mechanicNote": "P0135 stored: O2 Sensor Heater Circuit (Bank 1 Sensor 1). Please confirm the fault with a scan tool and check for: a failed sensor heater; a blown fuse; a wiring fault. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0141",
+    "category": "exhaust",
+    "technical": "O2 Sensor Heater Circuit (Bank 1 Sensor 2)",
+    "title": "The rear exhaust sensor heater has failed",
+    "plain": "The second exhaust sensor takes too long to warm up. You will not notice it while driving.",
+    "severity": "INFORMATIONAL",
+    "safeToDrive": true,
+    "urgency": "NEXT_SERVICE",
+    "causes": [
+      "A failed sensor heater",
+      "A blown fuse",
+      "A wiring fault"
+    ],
+    "action": "Safe to drive. Have it fixed at your next service.",
+    "costMin": 4000,
+    "costMax": 14000,
+    "part": "Oxygen sensor",
+    "mechanicNote": "P0141 stored: O2 Sensor Heater Circuit (Bank 1 Sensor 2). Please confirm the fault with a scan tool and check for: a failed sensor heater; a blown fuse; a wiring fault. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0700",
+    "category": "drivetrain",
+    "technical": "Transmission Control System (MIL Request)",
+    "title": "The gearbox has reported a fault",
+    "plain": "The gearbox computer has found a problem and stored its own code with more detail.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "Low gearbox fluid",
+      "A faulty gearbox sensor",
+      "A worn part inside"
+    ],
+    "action": "Drive gently and ask a mechanic to read the gearbox codes this week.",
+    "costMin": 2000,
+    "costMax": 80000,
+    "part": "Automatic gearbox",
+    "mechanicNote": "P0700 stored: Transmission Control System (MIL Request). Please confirm the fault with a scan tool and check for: low gearbox fluid; a faulty gearbox sensor; a worn part inside. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0715",
+    "category": "drivetrain",
+    "technical": "Input/Turbine Speed Sensor A Circuit",
+    "title": "A gearbox speed sensor has a fault",
+    "plain": "The gearbox cannot tell how fast the engine side is turning, so it may change gear roughly.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A failed speed sensor",
+      "A damaged wire",
+      "Dirty gearbox fluid"
+    ],
+    "action": "Avoid fast roads and have it checked this week.",
+    "costMin": 4000,
+    "costMax": 18000,
+    "part": "Gearbox input speed sensor",
+    "mechanicNote": "P0715 stored: Input/Turbine Speed Sensor A Circuit. Please confirm the fault with a scan tool and check for: a failed speed sensor; a damaged wire; dirty gearbox fluid. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0720",
+    "category": "drivetrain",
+    "technical": "Output Speed Sensor Circuit",
+    "title": "A gearbox output sensor has a fault",
+    "plain": "The gearbox cannot tell how fast the wheel side is turning, so gear changes may feel harsh.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A failed speed sensor",
+      "A damaged wire",
+      "A loose plug"
+    ],
+    "action": "Drive gently and have it checked this week.",
+    "costMin": 4000,
+    "costMax": 18000,
+    "part": "Gearbox output speed sensor",
+    "mechanicNote": "P0720 stored: Output Speed Sensor Circuit. Please confirm the fault with a scan tool and check for: a failed speed sensor; a damaged wire; a loose plug. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0730",
+    "category": "drivetrain",
+    "technical": "Incorrect Gear Ratio",
+    "title": "The gearbox is slipping",
+    "plain": "The gearbox is not holding gears as it should. Driving on can wear it out quickly.",
+    "severity": "CRITICAL",
+    "safeToDrive": false,
+    "urgency": "NOW",
+    "causes": [
+      "Low gearbox fluid",
+      "Worn clutches inside",
+      "A stuck valve"
+    ],
+    "action": "Stop driving and check for a fluid leak under the car. Call a mechanic.",
+    "costMin": 5000,
+    "costMax": 120000,
+    "part": "Automatic gearbox",
+    "mechanicNote": "P0730 stored: Incorrect Gear Ratio. Please confirm the fault with a scan tool and check for: low gearbox fluid; worn clutches inside; a stuck valve. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0741",
+    "category": "drivetrain",
+    "technical": "Torque Converter Clutch Circuit Performance or Stuck Off",
+    "title": "The gearbox is wasting fuel",
+    "plain": "A part that saves fuel at steady speed is not locking, so the car uses more fuel and runs warmer.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "Old gearbox fluid",
+      "A faulty valve",
+      "A worn torque converter"
+    ],
+    "action": "Safe for short trips. Have the fluid checked this week.",
+    "costMin": 4000,
+    "costMax": 60000,
+    "part": "Torque converter",
+    "mechanicNote": "P0741 stored: Torque Converter Clutch Circuit Performance or Stuck Off. Please confirm the fault with a scan tool and check for: old gearbox fluid; a faulty valve; a worn torque converter. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0500",
+    "category": "drivetrain",
+    "technical": "Vehicle Speed Sensor A",
+    "title": "The speed sensor has a fault",
+    "plain": "The car cannot measure its speed properly, so the speedometer may be wrong.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "A failed speed sensor",
+      "A damaged wire",
+      "A broken sensor ring"
+    ],
+    "action": "Follow the flow of traffic and have it fixed this week.",
+    "costMin": 2500,
+    "costMax": 10000,
+    "part": "Vehicle speed sensor",
+    "mechanicNote": "P0500 stored: Vehicle Speed Sensor A. Please confirm the fault with a scan tool and check for: a failed speed sensor; a damaged wire; a broken sensor ring. Test the wiring before replacing parts."
+  },
+  {
+    "code": "P0571",
+    "category": "drivetrain",
+    "technical": "Cruise Control/Brake Switch A Circuit",
+    "title": "The brake pedal switch has a fault",
+    "plain": "The switch behind the brake pedal is not working. Your brake lights may not come on.",
+    "severity": "WARNING",
+    "safeToDrive": false,
+    "urgency": "NOW",
+    "causes": [
+      "A worn brake switch",
+      "A switch out of position",
+      "A damaged wire"
+    ],
+    "action": "Ask someone to check your brake lights before driving. Fix this right away if they do not work.",
+    "costMin": 800,
+    "costMax": 4000,
+    "part": "Brake light switch",
+    "mechanicNote": "P0571 stored: Cruise Control/Brake Switch A Circuit. Please confirm the fault with a scan tool and check for: a worn brake switch; a switch out of position; a damaged wire. Test the wiring before replacing parts."
+  },
+  {
+    "code": "C0035",
+    "category": "drivetrain",
+    "technical": "Left Front Wheel Speed Sensor Circuit",
+    "title": "The left front wheel sensor has a fault",
+    "plain": "The anti-lock brakes may not work because one wheel is not reporting its speed. Normal brakes still work.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "Dirt on the sensor",
+      "A damaged wire",
+      "A failed sensor"
+    ],
+    "action": "Leave extra space when braking and have it fixed this week.",
+    "costMin": 2500,
+    "costMax": 12000,
+    "part": "Left front wheel speed sensor",
+    "mechanicNote": "C0035 stored: Left Front Wheel Speed Sensor Circuit. Please confirm the fault with a scan tool and check for: dirt on the sensor; a damaged wire; a failed sensor. Test the wiring before replacing parts."
+  },
+  {
+    "code": "C0040",
+    "category": "drivetrain",
+    "technical": "Right Front Wheel Speed Sensor Circuit",
+    "title": "The right front wheel sensor has a fault",
+    "plain": "The anti-lock brakes may not work because one wheel is not reporting its speed. Normal brakes still work.",
+    "severity": "WARNING",
+    "safeToDrive": true,
+    "urgency": "THIS_WEEK",
+    "causes": [
+      "Dirt on the sensor",
+      "A damaged wire",
+      "A failed sensor"
+    ],
+    "action": "Leave extra space when braking and have it fixed this week.",
+    "costMin": 2500,
+    "costMax": 12000,
+    "part": "Right front wheel speed sensor",
+    "mechanicNote": "C0040 stored: Right Front Wheel Speed Sensor Circuit. Please confirm the fault with a scan tool and check for: dirt on the sensor; a damaged wire; a failed sensor. Test the wiring before replacing parts."
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "coolant": { "label": "Engine Coolant Temp", "part": "Cooling system", "unit": "°C", "decimals": 1, "normal": [80, 105], "warnHigh": 105, "critHigh": 110, "noise": 0.5, "minJump": 5, "axis": [70, 125] },
+  "oil": { "label": "Oil Pressure", "part": "Engine oil", "unit": "PSI", "decimals": 1, "normal": [25, 65], "warnLow": 25, "critLow": 20, "noise": 0.8, "minJump": 6, "axis": [0, 75] },
+  "rpm": { "label": "Engine RPM", "part": "Engine", "unit": "RPM", "decimals": 0, "normal": [600, 6000], "critHigh": 6500, "noise": 108, "minJump": 700, "axis": [0, 7500] },
+  "speed": { "label": "Vehicle Speed", "part": "Vehicle", "unit": "km/h", "decimals": 0, "normal": [0, 180], "noise": 2.5, "minJump": 20, "axis": [0, 200] },
+  "load": { "label": "Engine Load", "part": "Engine", "unit": "%", "decimals": 1, "normal": [0, 85], "warnHigh": 85, "critHigh": 95, "noise": 1.7, "minJump": 13, "axis": [0, 100] },
+  "intake": { "label": "Intake Air Temp", "part": "Air intake", "unit": "°C", "decimals": 1, "normal": [10, 50], "warnHigh": 55, "noise": 0.8, "minJump": 6, "axis": [0, 70] },
+  "maf": { "label": "Mass Air Flow", "part": "Air intake", "unit": "g/s", "decimals": 1, "normal": [2, 25], "noise": 0.46, "minJump": 3.5, "axis": [0, 32] },
+  "battery": { "label": "Battery Voltage", "part": "Battery and charging", "unit": "V", "decimals": 2, "normal": [12.5, 14.8], "warnLow": 12, "critLow": 11, "noise": 0.046, "minJump": 0.4, "axis": [10, 15.5] }
+}

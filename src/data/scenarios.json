@@ -1,0 +1,11 @@
+{
+  "baseline": { "coolant": 90, "oil": 42, "rpm": 2200, "speed": 60, "load": 42, "intake": 28, "maf": 13, "battery": 13.8 },
+  "recoverySeconds": 30,
+  "scenarios": [
+    { "id": "normal", "label": "Normal Operation", "short": "Normal", "description": "All sensors stay within their safe ranges.", "targets": {}, "spikes": [] },
+    { "id": "coolant", "label": "Coolant Overheat", "short": "Overheat", "description": "The engine temperature climbs past its safe limit.", "targets": { "coolant": { "to": 118, "seconds": 54 }, "load": { "to": 66, "seconds": 60 } }, "spikes": [{ "tick": 9, "sensor": "maf", "delta": 6 }] },
+    { "id": "oil", "label": "Low Oil Pressure", "short": "Low Oil", "description": "The oil pressure falls below what the engine needs.", "targets": { "oil": { "to": 14, "seconds": 37 }, "rpm": { "to": 2600, "seconds": 40 } }, "spikes": [{ "tick": 9, "sensor": "rpm", "delta": 1300 }] },
+    { "id": "battery", "label": "Battery Drain", "short": "Battery", "description": "The battery loses charge because it is not being refilled.", "targets": { "battery": { "to": 10.6, "seconds": 64 }, "speed": { "to": 45, "seconds": 20 } }, "spikes": [{ "tick": 12, "sensor": "load", "delta": 24 }] },
+    { "id": "load", "label": "High Engine Load", "short": "High Load", "description": "The engine is forced to work far harder than normal.", "targets": { "load": { "to": 98, "seconds": 23 }, "rpm": { "to": 5600, "seconds": 34 }, "maf": { "to": 6, "seconds": 30 }, "intake": { "to": 53, "seconds": 50 }, "speed": { "to": 75, "seconds": 30 } }, "spikes": [{ "tick": 9, "sensor": "battery", "delta": -0.7 }] }
+  ]
+}
