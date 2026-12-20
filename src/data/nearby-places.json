@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "w1044474643",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.6653,
+    "lon": 73.05186,
+    "address": "I-9"
+  },
+  {
+    "id": "n5175855723",
+    "name": "AMX Honda",
+    "type": "mechanic",
+    "lat": 33.66222,
+    "lon": 73.04729,
+    "address": "I-9"
+  },
+  {
+    "id": "n266492439",
+    "name": "Petrol Station",
+    "type": "fuel",
+    "lat": 33.6594,
+    "lon": 73.05265,
+    "address": "I-9"
+  },
+  {
+    "id": "w1314059187",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.67496,
+    "lon": 73.05413,
+    "address": "H-9"
+  },
+  {
+    "id": "w1044475966",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.66188,
+    "lon": 73.04181,
+    "address": "H-9"
+  },
+  {
+    "id": "w1044475967",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.66267,
+    "lon": 73.04116,
+    "address": "H-9"
+  },
+  {
+    "id": "w1085905906",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.65908,
+    "lon": 73.05609,
+    "address": "I-9"
+  },
+  {
+    "id": "n6382122932",
+    "name": "ASIF Lahori, Vehicles Denting And Painting Shop",
+    "type": "mechanic",
+    "lat": 33.65725,
+    "lon": 73.05276,
+    "address": "I-9"
+  },
+  {
+    "id": "n4503681564",
+    "name": "PSO Station & CNG",
+    "type": "fuel",
+    "lat": 33.6605,
+    "lon": 73.06325,
+    "address": "I-9"
+  },
+  {
+    "id": "n6966220885",
+    "name": "Auto Club",
+    "type": "mechanic",
+    "lat": 33.65438,
+    "lon": 73.0442,
+    "address": "Service Road East I10, I-10"
+  },
+  {
+    "id": "n4151738789",
+    "name": "Sajjad Auto Workshop",
+    "type": "mechanic",
+    "lat": 33.65373,
+    "lon": 73.04245,
+    "address": "Street 1, I-10"
+  },
+  {
+    "id": "w23366612",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.66127,
+    "lon": 73.06663,
+    "address": "Dhoke Babu Irfan"
+  },
+  {
+    "id": "n4378743891",
+    "name": "Attock Gas Station",
+    "type": "fuel",
+    "lat": 33.68068,
+    "lon": 73.06055,
+    "address": "Faiz Ahmed Faiz Road, H-8"
+  },
+  {
+    "id": "w781083820",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.68189,
+    "lon": 73.04107,
+    "address": "G-9/4"
+  },
+  {
+    "id": "w297241173",
+    "name": "Pakistan State Oil",
+    "type": "fuel",
+    "lat": 33.68124,
+    "lon": 73.03834,
+    "address": "Service Road South G9, G-9/4"
+  },
+  {
+    "id": "w568974636",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.67729,
+    "lon": 73.06747,
+    "address": "H-8"
+  },
+  {
+    "id": "w721102907",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.67753,
+    "lon": 73.033,
+    "address": "G-9/1"
+  },
+  {
+    "id": "w1308575041",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.68413,
+    "lon": 73.04356,
+    "address": "G-9/4"
+  },
+  {
+    "id": "n4672149493",
+    "name": "BMW Islamabad",
+    "type": "mechanic",
+    "lat": 33.65393,
+    "lon": 73.03448,
+    "address": "I-10"
+  },
+  {
+    "id": "n9931405119",
+    "name": "Motorbike Simple Garages",
+    "type": "mechanic",
+    "lat": 33.68344,
+    "lon": 73.03984,
+    "address": "G-9/4"
+  },
+  {
+    "id": "w721102908",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.67658,
+    "lon": 73.03093,
+    "address": "G-9/1"
+  },
+  {
+    "id": "n12772052476",
+    "name": "Shell",
+    "type": "fuel",
+    "lat": 33.6667,
+    "lon": 73.07265,
+    "address": "Tipu Sultan Road, I-8 Markaz, I-8 Markaz Ground"
+  },
+  {
+    "id": "n12229985631",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.66103,
+    "lon": 73.02883,
+    "address": "H-10"
+  },
+  {
+    "id": "w568974628",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.67735,
+    "lon": 73.0694,
+    "address": "H-8"
+  },
+  {
+    "id": "w1309658630",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.67727,
+    "lon": 73.07091,
+    "address": "H-8"
+  },
+  {
+    "id": "n12162590454",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.65713,
+    "lon": 73.02875,
+    "address": "H-10"
+  },
+  {
+    "id": "n1794004048",
+    "name": "Bowray Tyres",
+    "type": "mechanic",
+    "lat": 33.6547,
+    "lon": 73.07035,
+    "address": "Dhoke Babu Irfan"
+  },
+  {
+    "id": "n6627097985",
+    "name": "Abbasi CNG",
+    "type": "fuel",
+    "lat": 33.65566,
+    "lon": 73.07165,
+    "address": "Dhoke Babu Irfan"
+  },
+  {
+    "id": "n1793992911",
+    "name": "Zain Battery And Oilchange Auto Workshop",
+    "type": "mechanic",
+    "lat": 33.65359,
+    "lon": 73.07049,
+    "address": "Dhoke Babu Irfan"
+  },
+  {
+    "id": "n6204102789",
+    "name": "Asif Nadeem Car AC And Auto",
+    "type": "mechanic",
+    "lat": 33.67598,
+    "lon": 73.02663,
+    "address": "G-10"
+  },
+  {
+    "id": "w23285631",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.64605,
+    "lon": 73.04203,
+    "address": "I-10"
+  },
+  {
+    "id": "n1793986904",
+    "name": "Auto DOC",
+    "type": "mechanic",
+    "lat": 33.6529,
+    "lon": 73.07103,
+    "address": "Dhoke Babu Irfan"
+  },
+  {
+    "id": "n4503826806",
+    "name": "Nazir Automobiles",
+    "type": "mechanic",
+    "lat": 33.68947,
+    "lon": 73.05185,
+    "address": "Street 14, G-8"
+  },
+  {
+    "id": "w23274247",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.65004,
+    "lon": 73.03243,
+    "address": "I-10"
+  },
+  {
+    "id": "w212032164",
+    "name": "HPR",
+    "type": "mechanic",
+    "lat": 33.67537,
+    "lon": 73.02513,
+    "address": "G-10"
+  },
+  {
+    "id": "n1794010051",
+    "name": "Diamond CNG",
+    "type": "fuel",
+    "lat": 33.65266,
+    "lon": 73.07121,
+    "address": "Dhoke Babu Irfan"
+  },
+  {
+    "id": "n297645624",
+    "name": "Petrol Station",
+    "type": "fuel",
+    "lat": 33.66812,
+    "lon": 73.07749,
+    "address": "I-8 Markaz Ground"
+  },
+  {
+    "id": "n12229985603",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.65868,
+    "lon": 73.02459,
+    "address": "H-10"
+  },
+  {
+    "id": "w781083816",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.67275,
+    "lon": 73.02353,
+    "address": "G-10"
+  },
+  {
+    "id": "n5244009723",
+    "name": "Shell Petrol Pump",
+    "type": "fuel",
+    "lat": 33.64389,
+    "lon": 73.04933,
+    "address": "IJP Road, Khayaban-e-Sir Syed"
+  },
+  {
+    "id": "w23285845",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.64555,
+    "lon": 73.03949,
+    "address": "I-10"
+  },
+  {
+    "id": "n12229859098",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.65635,
+    "lon": 73.02537,
+    "address": "H-10"
+  },
+  {
+    "id": "w23734641",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.67784,
+    "lon": 73.02489,
+    "address": "G-10"
+  },
+  {
+    "id": "w28513925",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.68446,
+    "lon": 73.03033,
+    "address": "G-9/1"
+  },
+  {
+    "id": "w781083817",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.67176,
+    "lon": 73.02178,
+    "address": "G-10"
+  },
+  {
+    "id": "w23285852",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.64452,
+    "lon": 73.03907,
+    "address": "I-10"
+  },
+  {
+    "id": "n12229985608",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.65867,
+    "lon": 73.02282,
+    "address": "H-10"
+  },
+  {
+    "id": "w498929122",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.65529,
+    "lon": 73.07609,
+    "address": "Dhoke Babu Irfan"
+  },
+  {
+    "id": "n6199004585",
+    "name": "Khyber 2D Car Service",
+    "type": "mechanic",
+    "lat": 33.68807,
+    "lon": 73.03486,
+    "address": "G-9"
+  },
+  {
+    "id": "w781083818",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.6712,
+    "lon": 73.0207,
+    "address": "G-10"
+  },
+  {
+    "id": "n6204110291",
+    "name": "Daewoo Car Repairing Point",
+    "type": "mechanic",
+    "lat": 33.67343,
+    "lon": 73.02119,
+    "address": "G-10"
+  },
+  {
+    "id": "n6051914187",
+    "name": "Petrol Station",
+    "type": "fuel",
+    "lat": 33.64341,
+    "lon": 73.06071,
+    "address": "New Katarian"
+  },
+  {
+    "id": "n6423582986",
+    "name": "Motor Clean",
+    "type": "mechanic",
+    "lat": 33.69164,
+    "lon": 73.05658,
+    "address": "Street 22, G-8"
+  },
+  {
+    "id": "w23273878",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.64961,
+    "lon": 73.02823,
+    "address": "I-10"
+  },
+  {
+    "id": "n4958492932",
+    "name": "N & J Workshop",
+    "type": "mechanic",
+    "lat": 33.67256,
+    "lon": 73.01999,
+    "address": "Street 36, G-10"
+  },
+  {
+    "id": "n6208220785",
+    "name": "Attock Petrol Pump",
+    "type": "fuel",
+    "lat": 33.67192,
+    "lon": 73.01941,
+    "address": "G-10"
+  },
+  {
+    "id": "w780222422",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.67355,
+    "lon": 73.01981,
+    "address": "G-10"
+  },
+  {
+    "id": "w28497063",
+    "name": "Karachi Company",
+    "type": "parking",
+    "lat": 33.68883,
+    "lon": 73.03272,
+    "address": "Rohtas Road, G-9"
+  },
+  {
+    "id": "n232641948",
+    "name": "Pakistan State Oil",
+    "type": "fuel",
+    "lat": 33.6894,
+    "lon": 73.03375,
+    "address": "G-9"
+  },
+  {
+    "id": "n6609825687",
+    "name": "Oil Change",
+    "type": "mechanic",
+    "lat": 33.68955,
+    "lon": 73.03358,
+    "address": "G-9"
+  },
+  {
+    "id": "n5244010222",
+    "name": "Apna CNG",
+    "type": "fuel",
+    "lat": 33.64079,
+    "lon": 73.04389,
+    "address": "Khayaban e Sirsyed, Khayaban-e-Sir Syed"
+  },
+  {
+    "id": "w28497077",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.68973,
+    "lon": 73.033,
+    "address": "G-9"
+  },
+  {
+    "id": "n4887841053",
+    "name": "Lilla CNG",
+    "type": "fuel",
+    "lat": 33.67185,
+    "lon": 73.01809,
+    "address": "Street 37, G-10"
+  },
+  {
+    "id": "w780222421",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.67229,
+    "lon": 73.01803,
+    "address": "G-10"
+  },
+  {
+    "id": "n4958492930",
+    "name": "Shakeel Tyres",
+    "type": "mechanic",
+    "lat": 33.67176,
+    "lon": 73.01789,
+    "address": "Street 37, G-10"
+  },
+  {
+    "id": "w28497061",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.68947,
+    "lon": 73.03102,
+    "address": "G-9"
+  },
+  {
+    "id": "w1558047105",
+    "name": "Independent",
+    "type": "fuel",
+    "lat": 33.66263,
+    "lon": 73.08301,
+    "address": "Faizabad"
+  },
+  {
+    "id": "n4423791491",
+    "name": "Enercon Computerised Tuneup Centre",
+    "type": "mechanic",
+    "lat": 33.67101,
+    "lon": 73.0172,
+    "address": "G-10"
+  },
+  {
+    "id": "w28497086",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.69014,
+    "lon": 73.03155,
+    "address": "G-9"
+  },
+  {
+    "id": "w264335726",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.66197,
+    "lon": 73.08326,
+    "address": "Faizabad"
+  },
+  {
+    "id": "w28497067",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.69078,
+    "lon": 73.03231,
+    "address": "G-9"
+  },
+  {
+    "id": "n4514149148",
+    "name": "Pakistan State Oil",
+    "type": "fuel",
+    "lat": 33.6434,
+    "lon": 73.0308,
+    "address": "I-10"
+  },
+  {
+    "id": "w1213959855",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.6565,
+    "lon": 73.01801,
+    "address": "H-11"
+  },
+  {
+    "id": "n4899250507",
+    "name": "PSO Inayat Filling Station",
+    "type": "fuel",
+    "lat": 33.6556,
+    "lon": 73.08209,
+    "address": "Murree Road, Shamsabad"
+  },
+  {
+    "id": "w1085708636",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.66689,
+    "lon": 73.01546,
+    "address": "H-10"
+  },
+  {
+    "id": "n4899250511",
+    "name": "Shell",
+    "type": "fuel",
+    "lat": 33.65439,
+    "lon": 73.08152,
+    "address": "Murree Road, Shamsabad"
+  },
+  {
+    "id": "n6208200085",
+    "name": "Asif Tyre Shop",
+    "type": "mechanic",
+    "lat": 33.67255,
+    "lon": 73.01601,
+    "address": "G-10"
+  },
+  {
+    "id": "n4887841041",
+    "name": "Shell",
+    "type": "fuel",
+    "lat": 33.6727,
+    "lon": 73.01603,
+    "address": "Bella Road, G-10"
+  },
+  {
+    "id": "w22814474",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.69641,
+    "lon": 73.04926,
+    "address": "G-8"
+  },
+  {
+    "id": "w1085708635",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.66814,
+    "lon": 73.01497,
+    "address": "G-10"
+  },
+  {
+    "id": "w264335718",
+    "name": "Petrol Station",
+    "type": "fuel",
+    "lat": 33.66049,
+    "lon": 73.08487,
+    "address": "Faizabad"
+  },
+  {
+    "id": "w1176297527",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.65831,
+    "lon": 73.08428,
+    "address": "Faizabad"
+  },
+  {
+    "id": "n1891103597",
+    "name": "CNG Station",
+    "type": "fuel",
+    "lat": 33.65278,
+    "lon": 73.08154,
+    "address": "Shamsabad"
+  },
+  {
+    "id": "w497185029",
+    "name": "High Court Parking",
+    "type": "parking",
+    "lat": 33.66899,
+    "lon": 73.01459,
+    "address": "G-10"
+  },
+  {
+    "id": "n6208206688",
+    "name": "Honda Centre",
+    "type": "mechanic",
+    "lat": 33.6761,
+    "lon": 73.01616,
+    "address": "G-10"
+  },
+  {
+    "id": "w23062530",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.68387,
+    "lon": 73.02046,
+    "address": "G-10"
+  },
+  {
+    "id": "n4899250489",
+    "name": "Ghosia Alignment And Workshop",
+    "type": "mechanic",
+    "lat": 33.66256,
+    "lon": 73.086,
+    "address": "Murree Road, Faizabad"
+  },
+  {
+    "id": "n4958569727",
+    "name": "NETKOM",
+    "type": "mechanic",
+    "lat": 33.6756,
+    "lon": 73.01533,
+    "address": "Bella Road, G-10"
+  },
+  {
+    "id": "w780854555",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.67491,
+    "lon": 73.01509,
+    "address": "G-10"
+  },
+  {
+    "id": "w23492280",
+    "name": "Jahangir Parking",
+    "type": "parking",
+    "lat": 33.69228,
+    "lon": 73.02999,
+    "address": "G-9"
+  },
+  {
+    "id": "w780854540",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.67544,
+    "lon": 73.01426,
+    "address": "G-10"
+  },
+  {
+    "id": "n244393698",
+    "name": "Pakistan State Oil",
+    "type": "fuel",
+    "lat": 33.69853,
+    "lon": 73.05019,
+    "address": "Hanna Road, G-8"
+  },
+  {
+    "id": "w23290645",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.69846,
+    "lon": 73.04586,
+    "address": "G-8"
+  },
+  {
+    "id": "w154535071",
+    "name": "Pakistan Monument Parking",
+    "type": "parking",
+    "lat": 33.69373,
+    "lon": 73.0708,
+    "address": "G-7"
+  },
+  {
+    "id": "n4774743521",
+    "name": "Shell Petrol Pump",
+    "type": "fuel",
+    "lat": 33.639,
+    "lon": 73.06865,
+    "address": "5th Road, Satellite Town"
+  },
+  {
+    "id": "w1085909144",
+    "name": "Total Parco",
+    "type": "fuel",
+    "lat": 33.64202,
+    "lon": 73.07428,
+    "address": "Satellite Town"
+  },
+  {
+    "id": "w721099466",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.69701,
+    "lon": 73.06391,
+    "address": "G-8/3"
+  },
+  {
+    "id": "w496321093",
+    "name": "ICT Administration Office Parking",
+    "type": "parking",
+    "lat": 33.66717,
+    "lon": 73.01141,
+    "address": "G-11"
+  },
+  {
+    "id": "w23290652",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.69939,
+    "lon": 73.04494,
+    "address": "G-8"
+  },
+  {
+    "id": "w270104398",
+    "name": "NESCOM Hospital",
+    "type": "parking",
+    "lat": 33.64818,
+    "lon": 73.01707,
+    "address": "I-11"
+  },
+  {
+    "id": "w967900106",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.66856,
+    "lon": 73.01011,
+    "address": "G-11"
+  },
+  {
+    "id": "w1085692715",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.65981,
+    "lon": 73.01089,
+    "address": "H-11"
+  },
+  {
+    "id": "n4607788290",
+    "name": "Guard Oil Change",
+    "type": "mechanic",
+    "lat": 33.64022,
+    "lon": 73.02536,
+    "address": "I-11"
+  },
+  {
+    "id": "w23062726",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.68582,
+    "lon": 73.01632,
+    "address": "G-10"
+  },
+  {
+    "id": "n4139933089",
+    "name": "Al Madina Diesel Laboratory",
+    "type": "mechanic",
+    "lat": 33.69742,
+    "lon": 73.06841,
+    "address": "Khayaban-e-Suhrwardy, G-7"
+  },
+  {
+    "id": "w215313069",
+    "name": "Shakar Parian",
+    "type": "parking",
+    "lat": 33.69469,
+    "lon": 73.0746,
+    "address": "G-7"
+  },
+  {
+    "id": "w453656783",
+    "name": "Metro Car Parking",
+    "type": "parking",
+    "lat": 33.63961,
+    "lon": 73.02528,
+    "address": "I-11"
+  },
+  {
+    "id": "n11056628895",
+    "name": "Pak Car AC",
+    "type": "mechanic",
+    "lat": 33.69925,
+    "lon": 73.06524,
+    "address": "G-7"
+  },
+  {
+    "id": "w740117914",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.70236,
+    "lon": 73.05052,
+    "address": "G-8/3"
+  },
+  {
+    "id": "n4139985089",
+    "name": "Bilal Car Electrician",
+    "type": "mechanic",
+    "lat": 33.69964,
+    "lon": 73.06741,
+    "address": "G-7"
+  },
+  {
+    "id": "n2190939467",
+    "name": "Khatak CNG",
+    "type": "fuel",
+    "lat": 33.6332,
+    "lon": 73.03643,
+    "address": "Pirwadhai"
+  },
+  {
+    "id": "n4157237891",
+    "name": "Petrol Station",
+    "type": "fuel",
+    "lat": 33.63795,
+    "lon": 73.02521,
+    "address": "I-11"
+  },
+  {
+    "id": "n4966392703",
+    "name": "Baig Autos",
+    "type": "mechanic",
+    "lat": 33.69864,
+    "lon": 73.07021,
+    "address": "Street 28, G-7"
+  },
+  {
+    "id": "w22999307",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.70356,
+    "lon": 73.04964,
+    "address": "G-8/3"
+  },
+  {
+    "id": "w1085702590",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.66351,
+    "lon": 73.00634,
+    "address": "G-11"
+  },
+  {
+    "id": "n4942272727",
+    "name": "Petrol Pump",
+    "type": "fuel",
+    "lat": 33.6314,
+    "lon": 73.06193,
+    "address": "Asghar Mall"
+  },
+  {
+    "id": "w22999291",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.70414,
+    "lon": 73.05026,
+    "address": "G-8/3"
+  },
+  {
+    "id": "w1535057992",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.66457,
+    "lon": 73.00576,
+    "address": "G-11"
+  },
+  {
+    "id": "n3038926834",
+    "name": "Midway CNG",
+    "type": "fuel",
+    "lat": 33.63475,
+    "lon": 73.07361,
+    "address": "Satellite Town"
+  },
+  {
+    "id": "n3517197842",
+    "name": "Shell",
+    "type": "fuel",
+    "lat": 33.634,
+    "lon": 73.02827,
+    "address": "Fouji Colony"
+  },
+  {
+    "id": "w1381692782",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.6925,
+    "lon": 73.01517,
+    "address": "F-10"
+  },
+  {
+    "id": "n1672924370",
+    "name": "Unique CNG Station",
+    "type": "fuel",
+    "lat": 33.63421,
+    "lon": 73.07611,
+    "address": "Sadiqabad Road, Afandi Colony"
+  },
+  {
+    "id": "w22965365",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.69534,
+    "lon": 73.01759,
+    "address": "F-10"
+  },
+  {
+    "id": "w1381692774",
+    "name": "Shell",
+    "type": "fuel",
+    "lat": 33.69351,
+    "lon": 73.0151,
+    "address": "F-10"
+  },
+  {
+    "id": "n4961746381",
+    "name": "Toyota Auto Workshop",
+    "type": "mechanic",
+    "lat": 33.69276,
+    "lon": 73.01424,
+    "address": "Street 57, F-10"
+  },
+  {
+    "id": "n1991976809",
+    "name": "Petrol Station",
+    "type": "fuel",
+    "lat": 33.65202,
+    "lon": 73.09413,
+    "address": "Dhoke Kala Khan"
+  },
+  {
+    "id": "w1381692780",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.69326,
+    "lon": 73.01432,
+    "address": "F-10"
+  },
+  {
+    "id": "w472386019",
+    "name": "Centaurus Mall Parking",
+    "type": "parking",
+    "lat": 33.70694,
+    "lon": 73.04874,
+    "address": "G-8/3"
+  },
+  {
+    "id": "w21360295",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.69123,
+    "lon": 73.01157,
+    "address": "F-10"
+  },
+  {
+    "id": "w1385383855",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.70596,
+    "lon": 73.0369,
+    "address": "F-8"
+  },
+  {
+    "id": "w11972400",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.6941,
+    "lon": 73.0138,
+    "address": "F-10"
+  },
+  {
+    "id": "w12689563",
+    "name": "Fatima Jinnah Park",
+    "type": "parking",
+    "lat": 33.69625,
+    "lon": 73.01625,
+    "address": "F-10"
+  },
+  {
+    "id": "w262892311",
+    "name": "ITP License Office Parking",
+    "type": "parking",
+    "lat": 33.70521,
+    "lon": 73.03275,
+    "address": "F-8"
+  },
+  {
+    "id": "w11972162",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.69371,
+    "lon": 73.01307,
+    "address": "F-10"
+  },
+  {
+    "id": "w1085091951",
+    "name": "Attock Petrol Pump",
+    "type": "fuel",
+    "lat": 33.67022,
+    "lon": 73.00121,
+    "address": "G-11"
+  },
+  {
+    "id": "n1707162833",
+    "name": "Pakistan State Oil",
+    "type": "fuel",
+    "lat": 33.70414,
+    "lon": 73.07197,
+    "address": "Rehman Baba Road, G-7"
+  },
+  {
+    "id": "n4416336777",
+    "name": "Petrol Station",
+    "type": "fuel",
+    "lat": 33.62563,
+    "lon": 73.05109,
+    "address": "Dhoke Mangtal"
+  },
+  {
+    "id": "w564381524",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.70873,
+    "lon": 73.05531,
+    "address": "G-8/3"
+  },
+  {
+    "id": "w1535057993",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.66162,
+    "lon": 73.00019,
+    "address": "G-11"
+  },
+  {
+    "id": "w22813579",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.70909,
+    "lon": 73.04629,
+    "address": "F-8"
+  },
+  {
+    "id": "n4416336752",
+    "name": "Petrol Station",
+    "type": "fuel",
+    "lat": 33.62441,
+    "lon": 73.0521,
+    "address": "Dhoke Mangtal"
+  },
+  {
+    "id": "w778655378",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.62748,
+    "lon": 73.03104,
+    "address": "Dhoke Hassu"
+  },
+  {
+    "id": "n11065390291",
+    "name": "Pirelli Boutique",
+    "type": "mechanic",
+    "lat": 33.70941,
+    "lon": 73.05637,
+    "address": "G-8/3"
+  },
+  {
+    "id": "w1573870013",
+    "name": "Total Parco Petrol Pump",
+    "type": "fuel",
+    "lat": 33.65252,
+    "lon": 73.09854,
+    "address": "Dhoke Kala Khan"
+  },
+  {
+    "id": "n4603321606",
+    "name": "Attock Filling Station",
+    "type": "fuel",
+    "lat": 33.62997,
+    "lon": 73.02413,
+    "address": "IJP Road, Fouji Colony"
+  },
+  {
+    "id": "n4416319726",
+    "name": "Pakistan State Oil",
+    "type": "fuel",
+    "lat": 33.6239,
+    "lon": 73.05087,
+    "address": "Dhoke Mangtal"
+  },
+  {
+    "id": "w496315855",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.66763,
+    "lon": 72.99859,
+    "address": "G-11"
+  },
+  {
+    "id": "w1453495215",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.68281,
+    "lon": 73.09834,
+    "address": "Islamabad"
+  },
+  {
+    "id": "w778655379",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.62467,
+    "lon": 73.03783,
+    "address": "Dhoke Hassu"
+  },
+  {
+    "id": "w11972624",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.69607,
+    "lon": 73.01133,
+    "address": "F-10"
+  },
+  {
+    "id": "w496314217",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.66828,
+    "lon": 72.99773,
+    "address": "G-11"
+  },
+  {
+    "id": "w564373197",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.71034,
+    "lon": 73.05844,
+    "address": "G-7"
+  },
+  {
+    "id": "n225578480",
+    "name": "Pakistan State Oil",
+    "type": "fuel",
+    "lat": 33.71,
+    "lon": 73.0389,
+    "address": "F8 markaz, F-8"
+  },
+  {
+    "id": "w266318861",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.69507,
+    "lon": 73.09134,
+    "address": "G-6"
+  },
+  {
+    "id": "w721245238",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.71137,
+    "lon": 73.05657,
+    "address": "F-7"
+  },
+  {
+    "id": "w262892314",
+    "name": "Fatima Jinnah Park",
+    "type": "parking",
+    "lat": 33.70813,
+    "lon": 73.02851,
+    "address": "F-8"
+  },
+  {
+    "id": "w23627627",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.69821,
+    "lon": 73.01085,
+    "address": "F-10"
+  },
+  {
+    "id": "w1064647871",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.69559,
+    "lon": 73.09235,
+    "address": "G-6"
+  },
+  {
+    "id": "n6195722608",
+    "name": "Raja Tyre Shop",
+    "type": "mechanic",
+    "lat": 33.66734,
+    "lon": 72.99573,
+    "address": "G-11"
+  },
+  {
+    "id": "n61146835",
+    "name": "Total Parco , F-10 Markaz",
+    "type": "fuel",
+    "lat": 33.69884,
+    "lon": 73.01125,
+    "address": "10th Avenue, F-10"
+  },
+  {
+    "id": "w568892428",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.71152,
+    "lon": 73.03843,
+    "address": "F-8"
+  },
+  {
+    "id": "n5763605024",
+    "name": "Mehar CNG Station",
+    "type": "fuel",
+    "lat": 33.66724,
+    "lon": 72.99563,
+    "address": "G-11"
+  },
+  {
+    "id": "w721263203",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.70471,
+    "lon": 73.08091,
+    "address": "G-7"
+  },
+  {
+    "id": "w226312437",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.71219,
+    "lon": 73.0583,
+    "address": "F-7"
+  },
+  {
+    "id": "n11721626747",
+    "name": "Byco Pump",
+    "type": "fuel",
+    "lat": 33.62827,
+    "lon": 73.02063,
+    "address": "IJP Road, Fouji Colony"
+  },
+  {
+    "id": "w967549821",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.68704,
+    "lon": 73.00071,
+    "address": "F-10"
+  },
+  {
+    "id": "w1359813569",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.64889,
+    "lon": 72.99961,
+    "address": "H-11"
+  },
+  {
+    "id": "n317751582",
+    "name": "Raja Jee CNG",
+    "type": "fuel",
+    "lat": 33.63766,
+    "lon": 73.09265,
+    "address": "Dhoke Ali Akbar"
+  },
+  {
+    "id": "n305775209",
+    "name": "Petrol Station",
+    "type": "fuel",
+    "lat": 33.62599,
+    "lon": 73.07548,
+    "address": "Afandi Colony"
+  },
+  {
+    "id": "n4409244889",
+    "name": "Naem Auto Moter Workshop",
+    "type": "mechanic",
+    "lat": 33.6259,
+    "lon": 73.07568,
+    "address": "Afandi Colony"
+  },
+  {
+    "id": "n4901403901",
+    "name": "Total Parco Petrol Pump",
+    "type": "fuel",
+    "lat": 33.62284,
+    "lon": 73.06697,
+    "address": "Murree Road, Ferozepur Mohallah"
+  },
+  {
+    "id": "n243495585",
+    "name": "Total Station",
+    "type": "fuel",
+    "lat": 33.71326,
+    "lon": 73.04026,
+    "address": "Kohistan Road, F-8"
+  },
+  {
+    "id": "n3443346128",
+    "name": "Total Filling Station",
+    "type": "fuel",
+    "lat": 33.62748,
+    "lon": 73.01918,
+    "address": "IJP Road, Fouji Colony"
+  },
+  {
+    "id": "w21055576",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.69935,
+    "lon": 73.0088,
+    "address": "F-10"
+  },
+  {
+    "id": "w264601908",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.71335,
+    "lon": 73.03838,
+    "address": "F-8"
+  },
+  {
+    "id": "w781190765",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.62022,
+    "lon": 73.06048,
+    "address": "Maqbulpura (Kartarpura)"
+  },
+  {
+    "id": "n1728060038",
+    "name": "Savour Foods",
+    "type": "parking",
+    "lat": 33.71319,
+    "lon": 73.06398,
+    "address": "G-7"
+  },
+  {
+    "id": "w781190764",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.61937,
+    "lon": 73.05916,
+    "address": "Maqbulpura (Kartarpura)"
+  },
+  {
+    "id": "w1036457769",
+    "name": "Isra Appartment Parking",
+    "type": "parking",
+    "lat": 33.6429,
+    "lon": 72.9997,
+    "address": "H-11"
+  },
+  {
+    "id": "w732563237",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.71387,
+    "lon": 73.06587,
+    "address": "G-7"
+  },
+  {
+    "id": "w320393573",
+    "name": "F-9 Park Kid's Play Zone Parking",
+    "type": "parking",
+    "lat": 33.70921,
+    "lon": 73.02094,
+    "address": "E-9"
+  },
+  {
+    "id": "w1085692677",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.64544,
+    "lon": 72.99782,
+    "address": "H-11"
+  },
+  {
+    "id": "w23627186",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.71469,
+    "lon": 73.06308,
+    "address": "F-7"
+  },
+  {
+    "id": "n4880262577",
+    "name": "Sohail Autos And Work Shop",
+    "type": "mechanic",
+    "lat": 33.66275,
+    "lon": 72.99183,
+    "address": "G-11"
+  },
+  {
+    "id": "n6195731592",
+    "name": "Tyre Shop",
+    "type": "mechanic",
+    "lat": 33.67052,
+    "lon": 72.99154,
+    "address": "G-11"
+  },
+  {
+    "id": "n13512491586",
+    "name": "NSTP Parking",
+    "type": "parking",
+    "lat": 33.64591,
+    "lon": 72.99696,
+    "address": "H-11"
+  },
+  {
+    "id": "w215313385",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.70429,
+    "lon": 73.08869,
+    "address": "G-6"
+  },
+  {
+    "id": "w1085905914",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.6722,
+    "lon": 72.99151,
+    "address": "G-11"
+  },
+  {
+    "id": "w337234320",
+    "name": "Petrol Station",
+    "type": "fuel",
+    "lat": 33.62503,
+    "lon": 73.01892,
+    "address": "Dhoke Hassu"
+  },
+  {
+    "id": "w23627184",
+    "name": "Car Park",
+    "type": "parking",
+    "lat": 33.71512,
+    "lon": 73.06385,
+    "address": "F-7"
+  }
+]

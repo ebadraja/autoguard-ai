@@ -62,3 +62,32 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Leaflet popups and controls in the app's card style. */
+.leaflet-container .leaflet-popup-content-wrapper {
+  @apply rounded-md border border-border bg-surface text-text shadow-lg;
+}
+.leaflet-container .leaflet-popup-content {
+  @apply m-4 min-w-[180px] text-body;
+}
+.leaflet-container .leaflet-popup-content p {
+  margin: 0;
+}
+.leaflet-container .leaflet-popup-content p:last-child:not(:first-child) {
+  @apply mt-2;
+}
+.leaflet-container .leaflet-popup-tip {
+  @apply bg-surface;
+}
+.leaflet-container a.leaflet-popup-close-button {
+  @apply h-8 w-8 leading-8 text-text-faint;
+}
+.leaflet-container .leaflet-bar a {
+  @apply flex h-11 w-11 items-center justify-center bg-surface text-text;
+}
+.leaflet-container .leaflet-control-attribution {
+  @apply bg-surface px-2 text-text-faint;
+}
+.leaflet-container .leaflet-control-attribution a {
+  @apply text-accent-text;
+}
