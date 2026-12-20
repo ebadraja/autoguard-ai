@@ -36,17 +36,20 @@ function fitLine(points: { x: number; y: number }[]): { slope: number; fit: numb
   return { slope: sxy / sxx, fit: sxy ** 2 / (sxx * syy) }
 }
 
-/** How fast a sensor is closing in on its critical limit, per driving second. Zero if it is not. */
+/**
+ * How fast a sensor is closing in on its critical limit, per driving second. Zero if it is not.
+ * Uses the steeper of the long and short trend, so a problem that just began is not underestimated.
+ */
 function approachRate(sensor: SensorId, readings: Reading[]): number {
   const recent = readings.slice(-TREND_READINGS)
   const first = recent[0]
   const last = recent[recent.length - 1]
   if (recent.length < MIN_TREND_READINGS || !first || !last) return 0
-  const { slope, fit } = fitLine(
-    recent.map((r) => ({ x: r.driveSeconds, y: distanceToCritical(sensor, r.values[sensor])?.distance ?? 0 })),
-  )
+  const points = recent.map((r) => ({ x: r.driveSeconds, y: distanceToCritical(sensor, r.values[sensor])?.distance ?? 0 }))
+  const { slope, fit } = fitLine(points)
   const closed = -slope * (last.driveSeconds - first.driveSeconds)
-  return closed >= SENSORS[sensor].noise * 3 && fit >= MIN_FIT ? -slope : 0
+  if (closed < SENSORS[sensor].noise * 3 || fit < MIN_FIT) return 0
+  return Math.max(-slope, -fitLine(points.slice(-MIN_TREND_READINGS)).slope)
 }
 
 /** How far the driver can safely continue, from readings on the scaled driving clock (oldest first). */
