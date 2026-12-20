@@ -28,8 +28,8 @@ export const KPICard = memo(function KPICard({ sensor, value, severity, trend, r
   return (
     <Card as="article" lift className="flex min-w-0 flex-col gap-3 lcd:!p-4">
       {severity === 'crit' && <span className="crit-ring" aria-hidden="true" />}
-      <div className="flex min-h-[22px] items-center justify-between gap-2">
-        <h3 className="truncate text-small text-text-muted" title={SENSORS[sensor].label}>
+      <div className="flex min-h-[22px] lcd:min-h-9 items-center justify-between gap-2">
+        <h3 className="truncate text-small text-text-muted lcd:whitespace-normal lcd:leading-tight" title={SENSORS[sensor].label}>
           {SENSORS[sensor].label}
         </h3>
         <Badge severity={severity} />

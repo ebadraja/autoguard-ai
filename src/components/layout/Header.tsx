@@ -1,7 +1,10 @@
 import { Clock } from 'lucide-react'
+import { useViewMode } from '../../hooks/useViewMode'
+import { Logo } from './Logo'
 import { StatusPill } from './StatusPill'
+import { ViewSwitcher } from './ViewSwitcher'
 
-export function DemoClockLabel() {
+function DemoClockLabel() {
   return (
     <span className="inline-flex items-center gap-1.5 whitespace-nowrap text-small text-text-muted">
       <Clock size={16} strokeWidth={2.5} aria-hidden="true" />
@@ -11,10 +14,22 @@ export function DemoClockLabel() {
 }
 
 export function Header() {
+  const { mode } = useViewMode()
   return (
-    <header className="relative z-30 flex h-16 shrink-0 items-center gap-5 border-b border-border bg-surface px-6">
-      <StatusPill />
-      <DemoClockLabel />
+    <header className="relative z-30 shrink-0 border-b border-border bg-surface">
+      <div className="flex h-16 items-center gap-5 px-6 lcd:gap-4 lcd:px-5 mobile:gap-2 mobile:px-3">
+        {mode !== 'desktop' && <Logo size="sm" variant="mark" />}
+        <StatusPill />
+        {mode !== 'mobile' && <DemoClockLabel />}
+        <div className="ml-auto flex items-center gap-2 mobile:gap-0">
+          <ViewSwitcher />
+        </div>
+      </div>
+      {mode === 'mobile' && (
+        <div className="flex h-7 items-center justify-center border-t border-border">
+          <DemoClockLabel />
+        </div>
+      )}
     </header>
   )
 }

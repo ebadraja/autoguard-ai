@@ -91,3 +91,8 @@
 .leaflet-container .leaflet-control-attribution a {
   @apply text-accent-text;
 }
+
+/* The in-car screen is read at arm's length, so small text is larger there. */
+[data-view='lcd'] .text-small {
+  font-size: 14px;
+}

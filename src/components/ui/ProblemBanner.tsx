@@ -45,7 +45,7 @@ export function ProblemBanner({ links, criticalOnly = false }: ProblemBannerProp
                 </h2>
                 <p>
                   {adviceFor({ ...shown, kind: 'limit' })}{' '}
-                  <span className="whitespace-nowrap text-text-faint">
+                  <span className="inline-block text-text-faint">
                     {spec.label}: {formatReading(shown.sensor, shown.value, units)}
                     {limit !== undefined && ` (limit ${formatLimit(shown.sensor, limit, units)})`}
                   </span>
