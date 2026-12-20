@@ -1,4 +1,5 @@
 import { Clock } from 'lucide-react'
+import { StatusPill } from './StatusPill'
 
 export function DemoClockLabel() {
   return (
@@ -11,7 +12,8 @@ export function DemoClockLabel() {
 
 export function Header() {
   return (
-    <header className="relative z-30 flex h-16 shrink-0 items-center justify-between border-b border-border bg-surface px-6">
+    <header className="relative z-30 flex h-16 shrink-0 items-center gap-5 border-b border-border bg-surface px-6">
+      <StatusPill />
       <DemoClockLabel />
     </header>
   )

@@ -4,7 +4,7 @@ export const Skeleton = ({ className = '' }: { className?: string }) => <div cla
 
 export function CardSkeleton() {
   return (
-    <Card className="flex h-[168px] flex-col justify-between" aria-hidden="true">
+    <Card className="flex h-[152px] flex-col justify-between" aria-hidden="true">
       <Skeleton className="h-4 w-2/3" />
       <Skeleton className="h-7 w-1/2" />
       <Skeleton className="h-9 w-full" />
