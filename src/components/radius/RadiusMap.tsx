@@ -14,6 +14,10 @@ import { PLACE_COLOR, PLACE_ICON } from './placeIcons'
 
 const CENTER: [number, number] = [HOME.lat, HOME.lon]
 const MAP_BOUNDS = HOME.mapBounds as LatLngBoundsExpression
+const WIDE_BOUNDS = HOME.wideBounds as LatLngBoundsExpression
+const TILE_URL = '/map-tiles/{z}/{x}/{y}.png'
+const ATTRIBUTION =
+  'Map data &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap</a> contributors'
 const MAX_MARKERS = 24
 /** Shown when there is no circle to fit. */
 const DEFAULT_VIEW_KM = 1.8
@@ -112,12 +116,9 @@ export function RadiusMap({ radius, suggested, selected }: RadiusMapProps) {
         maxBoundsViscosity={0.8}
         className="h-full w-full !bg-[#F8F9FB] !font-sans"
       >
-        <TileLayer
-          url="/map-tiles/{z}/{x}/{y}.png"
-          maxNativeZoom={16}
-          bounds={MAP_BOUNDS}
-          attribution='Map data &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap</a> contributors'
-        />
+        {/* The zoomed-out map covers a wider area; streets are only stored around the demo location. */}
+        <TileLayer url={TILE_URL} maxZoom={13} bounds={WIDE_BOUNDS} attribution={ATTRIBUTION} />
+        <TileLayer url={TILE_URL} minZoom={14} maxZoom={17} maxNativeZoom={16} bounds={MAP_BOUNDS} attribution={ATTRIBUTION} />
         <FollowCircle km={viewKm} following={following} onUserMove={() => setFollowing(false)} />
         {circleKm !== null && (
           <Circle
