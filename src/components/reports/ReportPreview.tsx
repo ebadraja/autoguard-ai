@@ -62,7 +62,7 @@ export function ReportPreview({ data }: { data: ReportData }) {
           {tiles.map(([label, value]) => (
             <div key={label} className="rounded-sm border border-[#E5E7EB] px-3 py-2">
               <dt className="text-small text-[#4B5563]">{label}</dt>
-              <dd className="whitespace-nowrap font-bold tabular-nums">{value}</dd>
+              <dd className="whitespace-nowrap font-bold tabular-nums mobile:whitespace-normal">{value}</dd>
             </div>
           ))}
         </dl>

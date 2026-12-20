@@ -53,6 +53,7 @@
 
 /* Dark theme: the same palette, with navy surfaces and light status tints as text. */
 [data-theme='dark'] {
+  color-scheme: dark;
   --color-bg: #0D1B2A;
   --color-bg-alt: #0D1B2A;
   --color-surface: #1B2838;

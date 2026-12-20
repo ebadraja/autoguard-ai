@@ -1,42 +1,10 @@
 import { motion } from 'framer-motion'
-import { CarFront, Monitor, Smartphone } from 'lucide-react'
-import type { ViewMode } from '../../hooks/useBreakpoint'
 import { useViewMode } from '../../hooks/useViewMode'
-import { Dropdown } from '../ui/Dropdown'
-import { ICON_BUTTON } from './styles'
+import { VIEWS } from './styles'
 
-const VIEWS = [
-  { id: 'desktop', label: 'Desktop', icon: Monitor },
-  { id: 'lcd', label: 'In-car', icon: CarFront },
-  { id: 'mobile', label: 'Mobile', icon: Smartphone },
-] as const satisfies readonly { id: ViewMode; label: string; icon: typeof Monitor }[]
-
+/** Desktop and in-car header. On a phone the same choice sits in Settings, where there is room. */
 export function ViewSwitcher() {
   const { mode, choose } = useViewMode()
-
-  if (mode === 'mobile') {
-    return (
-      <Dropdown label="Change view" triggerClass={ICON_BUTTON} trigger={<Smartphone size={20} aria-hidden="true" />}>
-        {(close) =>
-          VIEWS.map(({ id, label, icon: Icon }) => (
-            <button
-              key={id}
-              type="button"
-              aria-pressed={id === mode}
-              onClick={() => {
-                choose(id)
-                close()
-              }}
-              className={`flex h-11 w-full items-center gap-3 rounded-md px-3 font-medium ${id === mode ? 'bg-accent text-white' : 'hover:bg-bg-alt'}`}
-            >
-              <Icon size={20} aria-hidden="true" />
-              {label}
-            </button>
-          ))
-        }
-      </Dropdown>
-    )
-  }
 
   return (
     <div role="group" aria-label="View mode" className="flex rounded-md border border-border bg-bg-alt p-1 lcd:border-0 lcd:bg-transparent lcd:p-0">

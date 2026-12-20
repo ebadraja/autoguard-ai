@@ -1,10 +1,13 @@
 import { X } from 'lucide-react'
-import { useEffect, type ReactNode } from 'react'
-import { Outlet } from 'react-router-dom'
+import { motion } from 'framer-motion'
+import { useEffect, useLayoutEffect, useRef, type ReactNode } from 'react'
+import { Outlet, useLocation } from 'react-router-dom'
+import { useAlertSound } from '../../hooks/useAlertSound'
 import { useSwipeNav } from '../../hooks/useSwipeNav'
 import { useViewMode, type Frame } from '../../hooks/useViewMode'
 import { useSimulation } from '../../store/useSimulation'
 import { ErrorBanner } from '../ui/ErrorBanner'
+import { ErrorBoundary } from '../ui/ErrorBoundary'
 import { BottomNav } from './BottomNav'
 import { Header } from './Header'
 import { Sidebar } from './Sidebar'
@@ -37,6 +40,14 @@ export function Shell() {
   const { mode, frame, choose } = useViewMode()
   const swipe = useSwipeNav(mode === 'mobile')
 
+  const { pathname } = useLocation()
+  const main = useRef<HTMLElement>(null)
+  useAlertSound()
+
+  useLayoutEffect(() => {
+    main.current?.scrollTo(0, 0)
+  }, [pathname])
+
   useEffect(() => {
     start()
     return stop
@@ -47,9 +58,13 @@ export function Shell() {
       {mode === 'desktop' && <Sidebar />}
       <div className="flex min-w-0 flex-1 flex-col lcd:text-[16px]">
         <Header />
-        <main className="min-h-0 flex-1 overflow-y-auto overflow-x-hidden p-6 lcd:p-4 mobile:touch-pan-y mobile:p-4" {...swipe}>
+        <main ref={main} className="min-h-0 flex-1 overflow-y-auto overflow-x-hidden p-6 lcd:p-4 mobile:touch-pan-y mobile:p-4" {...swipe}>
           {status === 'error' && <ErrorBanner message="Live sensor data stopped unexpectedly." onRetry={reset} />}
-          <Outlet />
+          <motion.div key={pathname} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.32 }}>
+            <ErrorBoundary>
+              <Outlet />
+            </ErrorBoundary>
+          </motion.div>
         </main>
         {mode !== 'desktop' && <BottomNav />}
       </div>

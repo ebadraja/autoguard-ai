@@ -1,5 +1,5 @@
 import { AnimatePresence, MotionConfig, motion } from 'framer-motion'
-import { useCallback, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { Shell } from './components/layout/Shell'
 import { Dashboard } from './pages/Dashboard'
@@ -8,8 +8,8 @@ import { History } from './pages/History'
 import { Radius } from './pages/Radius'
 import { Reports } from './pages/Reports'
 import { Splash } from './pages/Splash'
-
-const SPLASH_KEY = 'autoguard-splash-shown'
+import { SPLASH_KEY } from './core/signOut'
+import { usePrefs } from './store/usePrefs'
 
 export function App() {
   const [ready, setReady] = useState(() => sessionStorage.getItem(SPLASH_KEY) === '1')
@@ -17,6 +17,11 @@ export function App() {
     sessionStorage.setItem(SPLASH_KEY, '1')
     setReady(true)
   }, [])
+
+  const theme = usePrefs((s) => s.theme)
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme
+  }, [theme])
 
   return (
     <MotionConfig reducedMotion="user" transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}>

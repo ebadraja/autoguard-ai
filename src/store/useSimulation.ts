@@ -32,6 +32,9 @@ interface SimulationState {
   faults: ActiveFault[]
   radius: RadiusResult | null
   session: Session
+  /** Newest alert the driver has seen in the notifications panel. */
+  seenId: number
+  markSeen: () => void
   start: () => void
   stop: () => void
   setScenario: (id: ScenarioId) => void
@@ -53,6 +56,7 @@ const fresh = () => ({
   faults: [],
   radius: null,
   session: new Session(Date.now()),
+  seenId: 0,
 })
 
 export const useSimulation = create<SimulationState>((set, get) => {
@@ -108,6 +112,7 @@ export const useSimulation = create<SimulationState>((set, get) => {
       }, FIRST_READING_MS)
     },
     stop: halt,
+    markSeen: () => set({ seenId: get().events[0]?.id ?? 0 }),
     setScenario: (id) => {
       if (id === get().scenario) return
       source.setScenario(id)

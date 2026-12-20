@@ -67,7 +67,7 @@ export function Reports() {
             {o.label}
           </label>
         ))}
-        <div className="ml-auto flex gap-3 mobile:ml-0 mobile:w-full mobile:[&>button]:flex-1">
+        <div className="ml-auto flex gap-3 mobile:ml-0 mobile:w-full mobile:gap-2 mobile:[&>button]:flex-1 mobile:[&>button]:px-2">
           <Button variant="secondary" icon={Download} disabled={!data} onClick={downloadCsv}>
             Download CSV
           </Button>
