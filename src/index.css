@@ -1,0 +1,64 @@
+@import './styles/tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-bg-alt font-sans text-body text-text antialiased;
+    overflow: hidden;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent-hi);
+    outline-offset: 4px;
+  }
+  button:not(:disabled),
+  [role='button'] {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  /* Solid ring whose opacity pulses: the content itself stays fully readable. */
+  .crit-ring {
+    @apply pointer-events-none absolute inset-0 rounded-md border-2 border-crit-solid shadow-crit;
+    animation: crit-pulse 1.6s ease-in-out infinite;
+  }
+  .crit-dot {
+    animation: crit-pulse 1.6s ease-in-out infinite;
+  }
+  .shimmer {
+    @apply relative overflow-hidden rounded-sm bg-border;
+  }
+  .shimmer::after {
+    content: '';
+    @apply absolute inset-0;
+    background: linear-gradient(90deg, transparent, var(--color-surface), transparent);
+    opacity: 0.6;
+    transform: translateX(-100%);
+    animation: shimmer 1.4s linear infinite;
+  }
+}
+
+@keyframes crit-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+@keyframes shimmer {
+  to { transform: translateX(100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+  }
+}

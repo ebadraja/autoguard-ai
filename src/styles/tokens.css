@@ -1,0 +1,74 @@
+@font-face { font-family: 'Inter'; font-weight: 400; font-style: normal; font-display: swap; src: url('/fonts/inter-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 500; font-style: normal; font-display: swap; src: url('/fonts/inter-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 600; font-style: normal; font-display: swap; src: url('/fonts/inter-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 700; font-style: normal; font-display: swap; src: url('/fonts/inter-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 800; font-style: normal; font-display: swap; src: url('/fonts/inter-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-weight: 500; font-style: normal; font-display: swap; src: url('/fonts/jetbrains-mono-latin-500-normal.woff2') format('woff2'); }
+
+:root {
+  /* Brand */
+  --color-navy: #0D1B2A;
+  --color-navy-soft: #1B2838;
+  --color-accent: #1565C0;
+  --color-accent-hi: #4FA8E8;
+  --color-accent-text: #1565C0;
+  --color-teal: #0097A7;
+
+  /* Surfaces */
+  --color-bg: #FFFFFF;
+  --color-bg-alt: #F8F9FB;
+  --color-surface: #FFFFFF;
+  --color-border: #E5E7EB;
+  --color-border-strong: #CBD5E1;
+
+  /* Text */
+  --color-text: #0D1B2A;
+  --color-text-muted: #6B7280;
+  --color-text-faint: #4B5563;
+  --color-text-inverse: #FFFFFF;
+  --color-decor-faint: #9CA3AF;
+
+  /* Status */
+  --color-good-bg: #E8F5E9;
+  --color-good-fg: #2E7D32;
+  --color-good-border: #A5D6A7;
+  --color-warn-bg: #FFF8E1;
+  --color-warn-fg: #F57F17;
+  --color-warn-text: #B45309;
+  --color-warn-border: #FFD54F;
+  --color-crit-bg: #FFEBEE;
+  --color-crit-fg: #C62828;
+  --color-crit-solid: #C62828;
+  --color-crit-border: #EF9A9A;
+
+  /* Effects */
+  --shadow-sm: 0 1px 2px rgba(13, 27, 42, 0.05);
+  --shadow-md: 0 4px 12px rgba(13, 27, 42, 0.08);
+  --shadow-lg: 0 12px 32px rgba(13, 27, 42, 0.12);
+  --shadow-xl: 0 24px 64px rgba(13, 27, 42, 0.18);
+  --shadow-crit: 0 0 0 2px rgba(198, 40, 40, 0.2), 0 0 24px rgba(198, 40, 40, 0.3);
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Dark theme: the same palette, with navy surfaces and light status tints as text. */
+[data-theme='dark'] {
+  --color-bg: #0D1B2A;
+  --color-bg-alt: #0D1B2A;
+  --color-surface: #1B2838;
+  --color-border: #33445A;
+  --color-border-strong: #4B5563;
+  --color-accent-text: #4FA8E8;
+  --color-text: #FFFFFF;
+  --color-text-muted: #CBD5E1;
+  --color-text-faint: #CBD5E1;
+  --color-good-bg: rgba(46, 125, 50, 0.25);
+  --color-good-fg: #A5D6A7;
+  --color-good-border: #2E7D32;
+  --color-warn-bg: rgba(245, 127, 23, 0.16);
+  --color-warn-text: #FFD54F;
+  --color-warn-border: #B45309;
+  --color-crit-bg: rgba(198, 40, 40, 0.25);
+  --color-crit-fg: #EF9A9A;
+  --color-crit-border: #C62828;
+}
