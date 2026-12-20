@@ -1,6 +1,6 @@
 import { CircleCheck, OctagonAlert } from 'lucide-react'
 import { classify } from '../../core/anomaly'
-import { distanceParts, formatMinutes, toUnits, unitOf } from '../../core/format'
+import { distanceParts, aboutMinutes, toUnits, unitOf } from '../../core/format'
 import type { RadiusResult } from '../../core/types'
 import { usePrefs } from '../../store/usePrefs'
 import { Card } from '../ui/Card'
@@ -86,7 +86,7 @@ export function RadiusCard({ radius }: { radius: RadiusResult }) {
           ? 'The warning is not getting worse. This is the most we will suggest.'
           : showTime
             ? 'You are parked. Switch off the engine before this time runs out.'
-            : `About ${formatMinutes(minutes)} at your current speed of ${speed}.`}
+            : `That is ${aboutMinutes(minutes)} at your current speed of ${speed}.`}
       </p>
     </Card>
   )

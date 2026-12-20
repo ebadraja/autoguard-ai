@@ -4,7 +4,7 @@ import { LocateFixed } from 'lucide-react'
 import { createElement, useEffect, useMemo, useRef, useState } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { Circle, MapContainer, Marker, Popup, TileLayer, useMap, useMapEvents } from 'react-leaflet'
-import { formatDistance, formatMinutes } from '../../core/format'
+import { aboutMinutes, formatDistance } from '../../core/format'
 import { HOME, PLACES, PLACE_LABEL, type Place, type PlaceType } from '../../core/places'
 import { DANGER_ZONE_KM } from '../../core/radius'
 import type { RadiusResult } from '../../core/types'
@@ -147,7 +147,7 @@ export function RadiusMap({ radius, suggested, selected }: RadiusMapProps) {
                 {PLACE_LABEL[p.type]}, {p.address}
               </p>
               <p className="font-semibold">
-                {formatDistance(p.km, units)} away, {passed ? `about ${formatMinutes(p.walkMinutes)} walk` : `about ${formatMinutes(p.driveMinutes)} drive`}
+                {formatDistance(p.km, units)} away, {passed ? `${aboutMinutes(p.walkMinutes)} walk` : `${aboutMinutes(p.driveMinutes)} drive`}
               </p>
             </Popup>
           </Marker>

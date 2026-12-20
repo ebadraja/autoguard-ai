@@ -46,7 +46,7 @@ export function Radius() {
       <ProblemBanner criticalOnly links={[{ to: '/faults', label: 'What’s wrong?' }]} />
 
       <div className="grid grid-cols-[minmax(0,1fr)_380px] gap-5 lcd:grid-cols-[minmax(0,1fr)_360px] lcd:gap-4 mobile:grid-cols-1">
-        <section aria-label="Map" className="min-h-[560px] lcd:min-h-[420px] mobile:order-2 mobile:h-[380px] mobile:min-h-0">
+        <section aria-label="Map" className="min-h-[560px] lcd:sticky lcd:top-0 lcd:h-[300px] lcd:min-h-0 lcd:self-start mobile:order-2 mobile:h-[380px] mobile:min-h-0">
           {radius ? <RadiusMap radius={radius} suggested={places} selected={selected} /> : <Skeleton className="h-full !rounded-md" />}
         </section>
         <div className="flex flex-col gap-4 mobile:contents">

@@ -50,6 +50,8 @@ export function formatDistance(km: number, units: Units): string {
   return `${value} ${unit}`
 }
 
+/** For use in sentences: "about 5 min", or "less than 1 min". */
+export const aboutMinutes = (minutes: number) => (minutes < 1 ? 'less than 1 min' : `about ${formatMinutes(minutes)}`)
 export const formatMinutes = (minutes: number) => (minutes < 1 ? 'less than 1 min' : `${Math.round(minutes)} min`)
 
 export function formatUptime(ms: number): string {
