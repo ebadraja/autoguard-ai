@@ -5,14 +5,14 @@ import { createElement, useEffect, useMemo, useRef, useState } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { Circle, MapContainer, Marker, Popup, TileLayer, useMap, useMapEvents } from 'react-leaflet'
 import { aboutMinutes, formatDistance } from '../../core/format'
-import { HOME, PLACES, PLACE_LABEL, type Place, type PlaceType } from '../../core/places'
+import { HOME, PLACE_LABEL, type Place, type PlaceType } from '../../core/places'
+import { useLocation } from '../../store/useLocation'
 import { DANGER_ZONE_KM } from '../../core/radius'
 import type { RadiusResult } from '../../core/types'
 import { usePrefs } from '../../store/usePrefs'
 import { Button } from '../ui/Button'
 import { PLACE_COLOR, PLACE_ICON } from './placeIcons'
 
-const CENTER: [number, number] = [HOME.lat, HOME.lon]
 const MAP_BOUNDS = HOME.mapBounds as LatLngBoundsExpression
 const WIDE_BOUNDS = HOME.wideBounds as LatLngBoundsExpression
 const TILE_URL = '/map-tiles/{z}/{x}/{y}.png'
@@ -52,7 +52,7 @@ const dangerIcon = divIcon({
 })
 
 /** Keeps the circle in view as it shrinks, until the driver moves the map themselves. */
-function FollowCircle({ km, following, onUserMove }: { km: number; following: boolean; onUserMove: () => void }) {
+function FollowCircle({ center, km, following, onUserMove }: { center: [number, number]; km: number; following: boolean; onUserMove: () => void }) {
   const map = useMap()
   useMapEvents({ dragstart: onUserMove })
 
@@ -65,24 +65,28 @@ function FollowCircle({ km, following, onUserMove }: { km: number; following: bo
   useEffect(() => {
     if (!following) return
     const fit = () => {
-      const zoom = Math.max(map.getMinZoom(), Math.min(16, map.getBoundsZoom(latLng(CENTER).toBounds(km * 2200))))
-      if (zoom !== map.getZoom() || map.distance(map.getCenter(), CENTER) > 5) map.setView(CENTER, zoom)
+      const zoom = Math.max(map.getMinZoom(), Math.min(16, map.getBoundsZoom(latLng(center).toBounds(km * 2200))))
+      if (zoom !== map.getZoom() || map.distance(map.getCenter(), center) > 5) map.setView(center, zoom)
     }
     map.whenReady(fit)
-  }, [map, km, following])
+  }, [map, center, km, following])
 
   return null
 }
 
 interface RadiusMapProps {
   radius: RadiusResult
+  /** Every place, nearest to the current location first. */
+  places: Place[]
   suggested: Place[]
   /** Place picked in the list; its popup opens on the map. */
   selected: { id: string; count: number } | null
 }
 
-export function RadiusMap({ radius, suggested, selected }: RadiusMapProps) {
+export function RadiusMap({ radius, places, suggested, selected }: RadiusMapProps) {
   const units = usePrefs((s) => s.units)
+  const { origin, status } = useLocation()
+  const center = useMemo<[number, number]>(() => [origin.lat, origin.lon], [origin])
   const [following, setFollowing] = useState(true)
   const markers = useRef(new Map<string, LeafletMarker>())
 
@@ -93,9 +97,9 @@ export function RadiusMap({ radius, suggested, selected }: RadiusMapProps) {
 
   const visible = useMemo(() => {
     const limit = passed ? 1 : (circleKm ?? DEFAULT_VIEW_KM)
-    const inside = PLACES.filter((p) => p.km <= limit).slice(0, MAX_MARKERS)
+    const inside = places.filter((p) => p.km <= limit).slice(0, MAX_MARKERS)
     return [...new Map([...suggested, ...inside].map((p) => [p.id, p])).values()]
-  }, [passed, circleKm, suggested])
+  }, [passed, circleKm, suggested, places])
 
   useEffect(() => {
     if (!selected) return
@@ -103,12 +107,12 @@ export function RadiusMap({ radius, suggested, selected }: RadiusMapProps) {
     markers.current.get(selected.id)?.openPopup()
   }, [selected])
 
-  useEffect(() => setFollowing(true), [radius.state])
+  useEffect(() => setFollowing(true), [radius.state, status])
 
   return (
     <div className="relative isolate h-full overflow-hidden rounded-md border border-border">
       <MapContainer
-        center={CENTER}
+        center={center}
         zoom={14}
         minZoom={12}
         maxZoom={17}
@@ -119,16 +123,16 @@ export function RadiusMap({ radius, suggested, selected }: RadiusMapProps) {
         {/* The zoomed-out map covers a wider area; streets are only stored around the demo location. */}
         <TileLayer url={TILE_URL} maxZoom={13} bounds={WIDE_BOUNDS} attribution={ATTRIBUTION} />
         <TileLayer url={TILE_URL} minZoom={14} maxZoom={17} maxNativeZoom={16} bounds={MAP_BOUNDS} attribution={ATTRIBUTION} />
-        <FollowCircle km={viewKm} following={following} onUserMove={() => setFollowing(false)} />
+        <FollowCircle center={center} km={viewKm} following={following} onUserMove={() => setFollowing(false)} />
         {circleKm !== null && (
           <Circle
-            center={CENTER}
+            center={center}
             radius={circleKm * 1000}
             pathOptions={{ color, opacity: passed ? 0.9 : 0.6, weight: passed ? 6 : 2, fillColor: color, fillOpacity: passed ? 0.2 : 0.12 }}
             interactive={false}
           />
         )}
-        {passed && <Marker position={[HOME.lat + DANGER_ZONE_KM / 111, HOME.lon]} icon={dangerIcon} interactive={false} keyboard={false} />}
+        {passed && <Marker position={[origin.lat + DANGER_ZONE_KM / 111, origin.lon]} icon={dangerIcon} interactive={false} keyboard={false} />}
         {visible.map((p) => (
           <Marker
             key={p.id}
@@ -152,10 +156,10 @@ export function RadiusMap({ radius, suggested, selected }: RadiusMapProps) {
             </Popup>
           </Marker>
         ))}
-        <Marker position={CENTER} icon={homeIcon} zIndexOffset={1000} title="You are here" alt="You are here">
+        <Marker position={center} icon={homeIcon} zIndexOffset={1000} title="You are here" alt="You are here">
           <Popup>
             <p className="text-h3">You are here</p>
-            <p className="text-text-muted">Demo location: {HOME.name}</p>
+            <p className="text-text-muted">{status === 'live' ? 'Your live location' : `Demo location: ${HOME.name}`}</p>
           </Popup>
         </Marker>
       </MapContainer>

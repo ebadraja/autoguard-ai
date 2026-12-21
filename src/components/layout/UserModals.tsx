@@ -4,6 +4,7 @@ import { formatUptime } from '../../core/format'
 import { HOME } from '../../core/places'
 import type { Severity } from '../../core/types'
 import { useNow } from '../../hooks/useNow'
+import { useLocation } from '../../store/useLocation'
 import { useSimulation } from '../../store/useSimulation'
 import { signOut } from '../../core/signOut'
 import { Badge } from '../ui/Badge'
@@ -32,13 +33,14 @@ export function ProfileModal({ onClose }: ModalContentProps) {
   const session = useSimulation((s) => s.session)
   const problems = useSimulation((s) => s.events.length)
   const now = useNow()
+  const live = useLocation((s) => s.status === 'live')
   return (
     <Modal title="Profile" onClose={onClose}>
       <Facts
         rows={[
           ['Driver', 'Demo driver'],
           ['Car', 'Simulated car, 8 sensors'],
-          ['Location', HOME.name],
+          ['Location', live ? 'Your live location' : `${HOME.name} (demo)`],
           ['Session started', format(session.startedAt, 'h:mm a')],
           ['Session length', formatUptime(now - session.startedAt)],
           ['Problems logged', String(problems)],
