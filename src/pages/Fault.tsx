@@ -7,18 +7,19 @@ import { Card } from '../components/ui/Card'
 import { EmptyState } from '../components/ui/EmptyState'
 import { ErrorBanner } from '../components/ui/ErrorBanner'
 import { CardSkeleton } from '../components/ui/Skeleton'
+import { findDtc, genericDtc } from '../core/dtc'
 import { buildReport } from '../core/reports'
 import { usePdfDownload } from '../hooks/usePdfDownload'
 import { usePrefs } from '../store/usePrefs'
 import { useSimulation } from '../store/useSimulation'
 
 export function Fault() {
-  const { faults, latest, severities, session } = useSimulation()
+  const { faults, latest, severities, session, mode, car } = useSimulation()
   const units = usePrefs((s) => s.units)
   const pdf = usePdfDownload()
   const saveSnapshot = () => {
     if (!latest) return
-    void pdf.download(buildReport({ type: 'snapshot', session, latest, severities, activeFaults: faults, units, explanations: true, mechanicNotes: true }))
+    void pdf.download(buildReport({ type: 'snapshot', session, latest, severities, activeFaults: faults, units, explanations: true, mechanicNotes: true, source: mode }))
   }
 
   return (
@@ -56,6 +57,28 @@ export function Fault() {
           </Card>
         )}
       </section>
+      {car && (
+        <section aria-labelledby="car-codes-title" className="flex flex-col gap-4">
+          <h2 id="car-codes-title" className="text-h2">
+            Codes stored in your car
+          </h2>
+          {car.codes.stored.length + car.codes.pending.length === 0 ? (
+            <Card>
+              <p className="text-text-muted">Your car’s computer has no fault codes stored.</p>
+            </Card>
+          ) : (
+            [...car.codes.stored.map((code) => ({ code, pending: false })), ...car.codes.pending.map((code) => ({ code, pending: true }))].map(({ code, pending }) => {
+              const dtc = findDtc(code) ?? genericDtc(code)
+              return dtc ? (
+                <div key={code + pending}>
+                  {pending && <p className="mb-2 text-small font-semibold text-warn-text">Pending: noticed once, not yet confirmed</p>}
+                  <FaultCard dtc={dtc} />
+                </div>
+              ) : null
+            })
+          )}
+        </section>
+      )}
       <DTCSearch />
     </div>
   )

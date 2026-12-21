@@ -36,7 +36,7 @@ function DeviceFrame({ frame, onExit, children }: { frame: Frame; onExit: () => 
 }
 
 export function Shell() {
-  const { status, start, stop, reset } = useSimulation()
+  const { status, start, stop, reset, notice, dismissNotice } = useSimulation()
   const { mode, frame, choose } = useViewMode()
   const swipe = useSwipeNav(mode === 'mobile')
 
@@ -60,6 +60,7 @@ export function Shell() {
         <Header />
         <main ref={main} className="min-h-0 flex-1 overflow-y-auto overflow-x-hidden p-6 lcd:p-4 mobile:touch-pan-y mobile:p-4" {...swipe}>
           {status === 'error' && <ErrorBanner message="Live sensor data stopped unexpectedly." onRetry={reset} />}
+          {notice && <ErrorBanner message={`${notice} Showing the demo again.`} onRetry={dismissNotice} actionLabel="Dismiss" />}
           <motion.div key={pathname} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.32 }}>
             <ErrorBoundary>
               <Outlet />

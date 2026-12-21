@@ -11,7 +11,8 @@ import { SENSOR_IDS, type SensorId } from '../core/types'
 import { usePrefs } from '../store/usePrefs'
 import { useSimulation } from '../store/useSimulation'
 
-const CHARTS: SensorId[] = ['coolant', 'oil', 'battery', 'load']
+/** Charted in this order, skipping any the car does not report. */
+const CHARTS: SensorId[] = ['coolant', 'oil', 'battery', 'load', 'rpm', 'speed']
 const RANGES = [1, 5, 15]
 /** 30 seconds of readings. */
 const SPARK_READINGS = 15
@@ -71,7 +72,9 @@ export function Dashboard() {
             </div>
           </div>
           <div className="grid grid-cols-2 gap-4 mobile:grid-cols-1">
-            {CHARTS.map((id) =>
+            {CHARTS.filter((id) => !latest || Number.isFinite(latest.values[id]))
+              .slice(0, 4)
+              .map((id) =>
               latest ? (
                 <SensorChart key={id} sensor={id} history={history} events={events} severity={severities[id]} rangeMs={minutes * 60_000} units={units} />
               ) : (

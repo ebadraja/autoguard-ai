@@ -1,11 +1,39 @@
 import { motion } from 'framer-motion'
-import { FlaskConical } from 'lucide-react'
+import { FlaskConical, PlugZap } from 'lucide-react'
 import { useRef, type KeyboardEvent } from 'react'
 import { SCENARIOS, getScenario } from '../../core/sensors'
 import { useSimulation } from '../../store/useSimulation'
+import { ConnectCarButton } from '../car/ConnectCar'
 import { Card } from '../ui/Card'
 
+/** Shown instead of the scenarios while a real car is connected. */
+function CarSource() {
+  const car = useSimulation((s) => s.car)
+  if (!car) return null
+  const { info } = car
+  const count = Object.values(info.sensors).filter(Boolean).length
+  return (
+    <Card as="section" aria-label="Data source" className="flex items-center gap-5 !py-3 compact:flex-col compact:items-stretch compact:gap-3">
+      <div className="min-w-0 flex-1">
+        <h2 className="flex items-center gap-2 font-semibold">
+          <PlugZap size={16} strokeWidth={2.5} className="text-good-fg" aria-hidden="true" />
+          Live from your car
+        </h2>
+        <p className="text-small text-text-muted">
+          {info.adapter}. {info.protocol}. Reports {count} of 8 main readings{info.vin ? `, VIN ${info.vin}` : ''}.
+        </p>
+      </div>
+      <ConnectCarButton />
+    </Card>
+  )
+}
+
 export function ScenarioSwitcher() {
+  const mode = useSimulation((s) => s.mode)
+  return mode === 'car' ? <CarSource /> : <Scenarios />
+}
+
+function Scenarios() {
   const scenario = useSimulation((s) => s.scenario)
   const setScenario = useSimulation((s) => s.setScenario)
   const group = useRef<HTMLDivElement>(null)
@@ -23,12 +51,15 @@ export function ScenarioSwitcher() {
 
   return (
     <Card as="section" aria-label="Simulation control" className="flex items-center gap-5 !py-3 compact:flex-col compact:items-stretch compact:gap-2">
-      <div className="shrink-0 compact:flex compact:items-baseline compact:justify-between compact:gap-3">
-        <h2 className="flex items-center gap-2 font-semibold">
-          <FlaskConical size={16} strokeWidth={2.5} className="text-teal" aria-hidden="true" />
-          Simulation Control
-        </h2>
-        <p className="text-small text-text-muted mobile:hidden">{getScenario(scenario).description}</p>
+      <div className="shrink-0 compact:flex compact:items-center compact:justify-between compact:gap-3">
+        <div>
+          <h2 className="flex items-center gap-2 font-semibold">
+            <FlaskConical size={16} strokeWidth={2.5} className="text-teal" aria-hidden="true" />
+            Simulation Control
+          </h2>
+          <p className="text-small text-text-muted mobile:hidden">{getScenario(scenario).description}</p>
+        </div>
+        <ConnectCarButton className="hidden compact:inline-flex" />
       </div>
       <div
         ref={group}
@@ -61,6 +92,7 @@ export function ScenarioSwitcher() {
           )
         })}
       </div>
+      <ConnectCarButton className="compact:hidden" />
     </Card>
   )
 }

@@ -1,5 +1,11 @@
 import { BASELINE, DEMO_SCALE, RECOVERY_SECONDS, SENSORS, TICK_SECONDS, getScenario } from './sensors'
-import { SENSOR_IDS, type PerSensor, type ScenarioId, type SensorSource } from './types'
+import type { Extras } from './extras'
+import { SENSOR_IDS, type PerSensor, type Reading, type ScenarioId, type SensorSource } from './types'
+
+const TANK_LITRES = 40
+/** Grams of air per litre of petrol burned: 14.7 to 1 mixture, 745 g per litre. */
+const AIR_PER_LITRE = 14.7 * 745
+const clamp01 = (v: number) => Math.max(0, Math.min(1, v))
 
 /** Deterministic pseudo-random number in [0, 1) for a given seed. */
 function random(seed: number): number {
@@ -31,6 +37,44 @@ export function createSimulator(): SensorSource {
   const base: PerSensor<number> = { ...BASELINE }
   let scenarioTick = 0
   let tick = 0
+  let fuelLitres = TANK_LITRES * 0.66
+  let distanceKm = 0
+  let milKm = 0
+
+  /** Readings a car reports beyond the core eight, kept consistent with the scenario. */
+  const extras = (values: PerSensor<number>, noise: (channel: number) => number): Extras => {
+    const strain = clamp01((base.load - BASELINE.load) / 56)
+    const airShort = clamp01((BASELINE.maf - base.maf) / 7)
+    const heat = clamp01((base.coolant - BASELINE.coolant) / 28)
+    const oilLow = clamp01((BASELINE.oil - base.oil) / 28)
+    const driven = (values.speed * TICK_SECONDS * DEMO_SCALE) / 3600
+    distanceKm += driven
+    fuelLitres = Math.max(3, fuelLitres - (values.maf * TICK_SECONDS * DEMO_SCALE) / AIR_PER_LITRE)
+    const critical = SENSOR_IDS.some((id) => {
+      const { critHigh, critLow } = SENSORS[id]
+      return (critHigh !== undefined && values[id] > critHigh) || (critLow !== undefined && values[id] < critLow)
+    })
+    if (critical) milKm += driven
+    // A healthy oxygen sensor flips between rich and lean every second or so.
+    const swing = (tick % 2 === 0 ? 1 : -1) * (0.85 + 0.15 * noise(8))
+    return {
+      throttle: 16 + strain * 62 + noise(0) * 1.2,
+      map: Math.min(95, 38 + strain * 50 + noise(1) * 1.5),
+      timing: 18 - strain * 9 - heat * 7 + noise(2) * 0.8,
+      stft: 1.2 + airShort * 16 + noise(3) * 2.2,
+      ltft: 2.3 + airShort * 9 + noise(4) * 0.3,
+      o2: Math.max(0.05, Math.min(0.95, 0.45 + 0.38 * swing * (1 - airShort * 0.7) - airShort * 0.25)),
+      oilTemp: 96 + heat * 30 + oilLow * 22 + strain * 8 + noise(5) * 0.6,
+      fuelLevel: (fuelLitres / TANK_LITRES) * 100,
+      ambient: 31 + noise(6) * 0.3,
+      baro: 95,
+      catTemp: 430 + strain * 290 + noise(7) * 6,
+      runTime: tick * TICK_SECONDS * DEMO_SCALE,
+      distSinceClear: 1240 + distanceKm,
+      distWithMil: milKm,
+      warmups: 23,
+    }
+  }
 
   return {
     setScenario(id: ScenarioId) {
@@ -59,7 +103,9 @@ export function createSimulator(): SensorSource {
         values[id] = Number(Math.max(0, value).toFixed(SENSORS[id].decimals))
       })
 
-      return { tick, at, driveSeconds: tick * TICK_SECONDS * DEMO_SCALE, values }
+      const noise = (channel: number) => boundedNoise(salt + scenarioTick * 131 + (40 + channel) * 17)
+      const reading: Reading = { tick, at, driveSeconds: tick * TICK_SECONDS * DEMO_SCALE, values, extra: extras(values, noise) }
+      return reading
     },
   }
 }

@@ -5,6 +5,7 @@ import { Shell } from './components/layout/Shell'
 import { Dashboard } from './pages/Dashboard'
 import { Fault } from './pages/Fault'
 import { History } from './pages/History'
+import { Insights } from './pages/Insights'
 import { Radius } from './pages/Radius'
 import { Reports } from './pages/Reports'
 import { Splash } from './pages/Splash'
@@ -32,6 +33,7 @@ export function App() {
             <Routes>
               <Route element={<Shell />}>
                 <Route index element={<Dashboard />} />
+                <Route path="insights" element={<Insights />} />
                 <Route path="radius" element={<Radius />} />
                 <Route path="faults" element={<Fault />} />
                 <Route path="history" element={<History />} />

@@ -57,13 +57,13 @@ export function computeRadius(readings: Reading[]): RadiusResult {
   const current = readings[readings.length - 1]
   if (!current) throw new Error('computeRadius needs at least one reading')
 
-  const speeds = readings.slice(-5).map((r) => r.values.speed)
-  const speedKmh = speeds.reduce((a, b) => a + b, 0) / speeds.length
+  const speeds = readings.slice(-5).map((r) => r.values.speed).filter(Number.isFinite)
+  const speedKmh = speeds.length > 0 ? speeds.reduce((a, b) => a + b, 0) / speeds.length : 0
   const common = { speedKmh, stationary: speedKmh < 1, at: current.at }
 
   const candidates = SENSOR_IDS.flatMap((sensor) => {
     const value = current.values[sensor]
-    const d = distanceToCritical(sensor, value)
+    const d = Number.isFinite(value) ? distanceToCritical(sensor, value) : null
     return d ? [{ sensor, value, ...d, rate: approachRate(sensor, readings) }] : []
   })
   const toCause = (c: (typeof candidates)[number]) => ({

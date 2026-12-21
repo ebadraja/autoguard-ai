@@ -43,6 +43,7 @@ export class Session {
 
     for (const { sensor, value, severity, spike } of detections) {
       const stat = this.stats[sensor]
+      if (!Number.isFinite(value)) continue
       stat.count += 1
       stat.sum += value
       stat.min = Math.min(stat.min, value)

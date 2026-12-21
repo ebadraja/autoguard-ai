@@ -109,7 +109,7 @@ function ReportDocument({ data }: { data: ReportData }) {
         </View>
 
         <View style={s.footer} fixed>
-          <Text>Simulated sensor data at 10x driving time. Created {format(data.generatedAt, 'd MMM yyyy, h:mm a')}.</Text>
+          <Text>{data.source === 'car' ? 'Live readings from the car.' : 'Simulated sensor data at 10x driving time.'} Created {format(data.generatedAt, 'd MMM yyyy, h:mm a')}.</Text>
           <Text render={({ pageNumber, totalPages }) => `Page ${pageNumber} of ${totalPages}`} />
         </View>
 

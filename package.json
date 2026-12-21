@@ -28,6 +28,8 @@
     "@types/node": "^26.6.12",
     "@types/react": "^18.3.33",
     "@types/react-dom": "^18.3.7",
+    "@types/w3c-web-serial": "^1.0.9",
+    "@types/web-bluetooth": "^0.0.22",
     "@vitejs/plugin-react": "^6.3.1",
     "autoprefixer": "^10.7.1",
     "postcss": "^8.5.35",

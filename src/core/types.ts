@@ -1,3 +1,5 @@
+import type { Extras } from './extras'
+
 export const SENSOR_IDS = ['coolant', 'oil', 'rpm', 'speed', 'load', 'intake', 'maf', 'battery'] as const
 export type SensorId = (typeof SENSOR_IDS)[number]
 
@@ -40,10 +42,13 @@ export interface Reading {
   at: number
   /** Scaled driving time in seconds. */
   driveSeconds: number
+  /** NaN when the car does not report that sensor. */
   values: PerSensor<number>
+  /** Extra readings for the Car Insights screen, when available. */
+  extra?: Extras
 }
 
-/** Anything that can supply readings; a real OBD-II reader could replace the simulator. */
+/** Anything that can supply readings: the simulator, or a real car through an OBD-II adapter. */
 export interface SensorSource {
   setScenario(id: ScenarioId): void
   next(at: number): Reading

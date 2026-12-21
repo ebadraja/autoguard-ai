@@ -5,7 +5,7 @@ const TREND_READINGS = 10
 
 /** Direction over the last 10 readings, ignoring movement that is only noise. */
 export function trendOf(sensor: SensorId, history: Reading[]): 'up' | 'down' | 'flat' {
-  const values = history.slice(-TREND_READINGS).map((r) => r.values[sensor])
+  const values = history.slice(-TREND_READINGS).map((r) => r.values[sensor]).filter(Number.isFinite)
   if (values.length < 4) return 'flat'
   const half = Math.floor(values.length / 2)
   const mean = (list: number[]) => list.reduce((a, b) => a + b, 0) / list.length

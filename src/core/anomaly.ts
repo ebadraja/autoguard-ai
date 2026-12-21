@@ -14,7 +14,8 @@ export function classify(sensor: SensorId, value: number): Severity {
   return value < s.normal[0] || value > s.normal[1] ? 'minor' : 'good'
 }
 
-export function zScore(window: number[], value: number): number {
+export function zScore(all: number[], value: number): number {
+  const window = all.filter(Number.isFinite)
   if (window.length < Z_MIN_READINGS) return 0
   const mean = window.reduce((a, b) => a + b, 0) / window.length
   const std = Math.sqrt(window.reduce((a, b) => a + (b - mean) ** 2, 0) / window.length)
@@ -30,6 +31,7 @@ export function detect(previous: Reading[], current: Reading): Detection[] {
   const last = window[window.length - 1]
   return SENSOR_IDS.map((sensor) => {
     const value = current.values[sensor]
+    if (!Number.isFinite(value)) return { sensor, value, severity: 'good' as const, spike: false, z: 0 }
     const z = zScore(window.map((r) => r.values[sensor]), value)
     const jump = last ? value - last.values[sensor] : 0
     const spike = Math.abs(z) > Z_LIMIT && Math.abs(jump) >= SENSORS[sensor].minJump && Math.sign(jump) === Math.sign(z)

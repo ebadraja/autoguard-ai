@@ -1,4 +1,5 @@
-import { Clock } from 'lucide-react'
+import { Clock, PlugZap } from 'lucide-react'
+import { useSimulation } from '../../store/useSimulation'
 import { useViewMode } from '../../hooks/useViewMode'
 import { usePrefs } from '../../store/usePrefs'
 import { Logo } from './Logo'
@@ -9,10 +10,12 @@ import { UserMenu } from './UserMenu'
 import { ViewSwitcher } from './ViewSwitcher'
 
 function DemoClockLabel() {
+  const car = useSimulation((s) => s.mode === 'car')
+  const Icon = car ? PlugZap : Clock
   return (
     <span className="inline-flex items-center gap-1.5 whitespace-nowrap text-small text-text-muted">
-      <Clock size={16} strokeWidth={2.5} aria-hidden="true" />
-      Demo time: 10× real-time
+      <Icon size={16} strokeWidth={2.5} className={car ? 'text-good-fg' : ''} aria-hidden="true" />
+      {car ? 'Live from your car' : 'Demo time: 10× real-time'}
     </span>
   )
 }

@@ -20,6 +20,7 @@ const MAX_LOG_ROWS = 40
 
 export interface ReportData {
   type: ReportType | 'snapshot'
+  source: 'demo' | 'car'
   title: string
   units: Units
   generatedAt: number
@@ -44,6 +45,7 @@ export interface ReportInput {
   units: Units
   explanations: boolean
   mechanicNotes: boolean
+  source?: 'demo' | 'car'
 }
 
 export function countBySeverity(events: AnomalyEvent[]): ReportData['counts'] {
@@ -57,11 +59,12 @@ function sample<T>(items: T[], max: number): T[] {
   return Array.from({ length: max }, (_, i) => items[Math.round((i * (items.length - 1)) / (max - 1))]).filter((x) => x !== undefined)
 }
 
-export function buildReport({ type, session, latest, severities, activeFaults, units, explanations, mechanicNotes }: ReportInput): ReportData {
+export function buildReport({ type, session, latest, severities, activeFaults, units, explanations, mechanicNotes, source = 'demo' }: ReportInput): ReportData {
   const codes = type === 'snapshot' ? activeFaults.map((f) => f.dtc.code) : [...new Set(session.events.flatMap((e) => e.dtc ?? []))]
   return {
     type,
     title: REPORT_TITLE[type],
+    source,
     units,
     generatedAt: Date.now(),
     startedAt: session.startedAt,

@@ -142,7 +142,7 @@ export function ReportPreview({ data }: { data: ReportData }) {
             </p>
           </section>
         )}
-        <footer className="border-t border-[#E5E7EB] pt-3 text-small text-[#4B5563]">Simulated sensor data at 10× driving time.</footer>
+        <footer className="border-t border-[#E5E7EB] pt-3 text-small text-[#4B5563]">{data.source === 'car' ? 'Live readings from the car.' : 'Simulated sensor data at 10× driving time.'}</footer>
       </div>
     </article>
   )

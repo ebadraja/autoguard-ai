@@ -21,6 +21,7 @@ export function unitOf(sensor: SensorId, units: Units): string {
 }
 
 export function formatValue(sensor: SensorId, value: number, units: Units): string {
+  if (!Number.isFinite(value)) return '-'
   const decimals = SENSORS[sensor].decimals
   return toUnits(sensor, value, units).toLocaleString('en-US', { minimumFractionDigits: decimals, maximumFractionDigits: decimals })
 }

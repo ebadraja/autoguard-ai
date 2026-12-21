@@ -20,14 +20,14 @@ const TYPES: { id: ReportType; icon: LucideIcon; text: string }[] = [
 ]
 
 export function Reports() {
-  const { session, latest, severities, faults } = useSimulation()
+  const { session, latest, severities, faults, mode } = useSimulation()
   const units = usePrefs((s) => s.units)
   const [type, setType] = useState<ReportType>('problems')
   const [explanations, setExplanations] = useState(true)
   const [mechanicNotes, setMechanicNotes] = useState(false)
   const { busy, failed, download } = usePdfDownload()
 
-  const build = () => (latest ? buildReport({ type, session, latest, severities, activeFaults: faults, units, explanations, mechanicNotes }) : null)
+  const build = () => (latest ? buildReport({ type, session, latest, severities, activeFaults: faults, units, explanations, mechanicNotes, source: mode }) : null)
   const data = build()
 
   const downloadPdf = () => {

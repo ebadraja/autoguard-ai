@@ -79,6 +79,7 @@ export function HelpModal({ onClose }: ModalContentProps) {
         <li>Watch the reading change. The label turns to Watch Out, then Stop Now.</li>
         <li>Open Safe Drive Radius to see how far the car can still go.</li>
         <li>Open Fault Explainer to read what is wrong and what to do.</li>
+        <li>Open Car Insights for fuel use, driving score and the car’s self-checks.</li>
         <li>Save a PDF from Reports to show a mechanic.</li>
       </ol>
       <div className="mt-5 flex justify-end">
@@ -111,7 +112,7 @@ export function AboutModal({ onClose }: ModalContentProps) {
         />
       </div>
       <p className="mt-3 text-text-muted">
-        All readings are simulated and run at 10× driving time. This is a demonstration, not a replacement for a mechanic. Map data © OpenStreetMap contributors.
+        Demo readings are simulated and run at 10× driving time. With an ELM327 adapter it can read a real car. This is a demonstration, not a replacement for a mechanic. Map data © OpenStreetMap contributors.
       </p>
     </Modal>
   )

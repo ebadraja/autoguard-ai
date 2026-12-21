@@ -1,9 +1,12 @@
-import { FlaskConical } from 'lucide-react'
+import { FlaskConical, PlugZap } from 'lucide-react'
+import { useSimulation } from '../../store/useSimulation'
 import { NavLink } from 'react-router-dom'
 import { Logo } from './Logo'
 import { NAV_ITEMS } from './nav'
 
 export function Sidebar() {
+  const car = useSimulation((s) => s.mode === 'car')
+  const Icon = car ? PlugZap : FlaskConical
   return (
     <aside className="flex w-60 shrink-0 flex-col bg-navy text-white">
       <div className="flex h-16 items-center px-5">
@@ -36,8 +39,8 @@ export function Sidebar() {
         ))}
       </nav>
       <p className="flex items-start gap-2 px-5 py-5 text-small text-[#CBD5E1]">
-        <FlaskConical size={16} strokeWidth={2.5} className="mt-px shrink-0" aria-hidden="true" />
-        Simulated sensor data. Not connected to a real vehicle.
+        <Icon size={16} strokeWidth={2.5} className="mt-px shrink-0" aria-hidden="true" />
+        {car ? 'Live data from your car through an OBD-II adapter.' : 'Simulated sensor data. Not connected to a real vehicle.'}
       </p>
     </aside>
   )

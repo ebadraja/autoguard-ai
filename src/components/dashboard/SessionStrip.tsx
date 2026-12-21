@@ -6,8 +6,8 @@ import { useSimulation } from '../../store/useSimulation'
 import { Card } from '../ui/Card'
 
 /** Problems per hour of (scaled) driving. */
-export function anomalyRate(count: number, uptimeMs: number): string {
-  const drivingHours = (uptimeMs / 3_600_000) * DEMO_SCALE
+export function anomalyRate(count: number, uptimeMs: number, scale = DEMO_SCALE): string {
+  const drivingHours = (uptimeMs / 3_600_000) * scale
   return count === 0 || drivingHours <= 0 ? '0' : (count / drivingHours).toFixed(1)
 }
 
@@ -15,9 +15,10 @@ export function SessionStrip() {
   const now = useNow()
   const startedAt = useSimulation((s) => s.session.startedAt)
   const count = useSimulation((s) => s.events.length)
+  const scale = useSimulation((s) => (s.mode === 'car' ? 1 : DEMO_SCALE))
   const uptime = Math.max(0, now - startedAt)
   const items = [
-    { icon: Activity, label: 'Anomaly rate', value: `${anomalyRate(count, uptime)} per driving hour` },
+    { icon: Activity, label: 'Anomaly rate', value: `${anomalyRate(count, uptime, scale)} per driving hour` },
     { icon: Timer, label: 'Session uptime', value: formatUptime(uptime) },
   ]
   return (
