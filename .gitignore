@@ -3,3 +3,4 @@ dist/
 *.log
 desktop.ini
 *.tsbuildinfo
+.vercel

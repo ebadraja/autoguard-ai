@@ -1,0 +1,6 @@
+*.md
+!README.md
+*.docx
+desktop.ini
+dist
+node_modules
